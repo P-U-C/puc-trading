@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:55:08Z",
+  "generated_at": "2026-12-08T13:55:08Z",
   "generator": {
     "mode": "merge",
     "name": "merge_convergence",
@@ -9,9 +9,9 @@
   "scores": [
     {
       "avg_rank": 2.0,
-      "convergence_score": 0.588,
+      "convergence_score": 0.412,
       "convergence_tier": "MEDIUM",
-      "direct_mentions": 1,
+      "direct_mentions": 0,
       "models_mentioning": 1,
       "row_sources": [
         "llm_survey",
@@ -21,9 +21,9 @@
       "score_components": {
         "catalyst_weight": 0.5,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4226,
+        "evidence_strength": 0.4356,
         "exposure_strength": 0.85,
-        "freshness_weight": 0.4974,
+        "freshness_weight": 0.4056,
         "llm_score": 0.928,
         "tradability_weight": 1.0
       },
@@ -54,9 +54,9 @@
     },
     {
       "avg_rank": 1.0,
-      "convergence_score": 0.625,
-      "convergence_tier": "HIGH",
-      "direct_mentions": 1,
+      "convergence_score": 0.45,
+      "convergence_tier": "MEDIUM",
+      "direct_mentions": 0,
       "models_mentioning": 1,
       "row_sources": [
         "llm_survey",
@@ -68,7 +68,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.85,
-        "freshness_weight": 0.594,
+        "freshness_weight": 0.5857,
         "llm_score": 0.928,
         "tradability_weight": 1.0
       },
@@ -111,9 +111,9 @@
       "score_components": {
         "catalyst_weight": 1.0,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4371,
+        "evidence_strength": 0.4368,
         "exposure_strength": 0.95,
-        "freshness_weight": 0.5318,
+        "freshness_weight": 0.5278,
         "llm_score": 0.9244,
         "tradability_weight": 1.0
       },
@@ -170,9 +170,9 @@
       "score_components": {
         "catalyst_weight": 1.0,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.5,
+        "evidence_strength": 0.4333,
         "exposure_strength": 0.9,
-        "freshness_weight": 0.5083,
+        "freshness_weight": 0.5903,
         "llm_score": 0.9205,
         "tradability_weight": 1.0
       },
@@ -192,7 +192,10 @@
         "clm_space_satellit_spacex_launches_3_ast_spacemobile_bluebi",
         "clm_space_satellit_title_unmatched_10_q",
         "clm_space_satellit_title_unmatched_ex_99_1",
-        "clm_space_satellit_ast_spacemobile_to_build_own_20_ton_rock"
+        "clm_space_satellit_ast_spacemobile_to_build_own_20_ton_rock",
+        "clm_space_satellit_ast_spacemobile_d2d_satellite_launch_tar",
+        "clm_space_satellit_ast_spacemobile_eyes_nationwide_intermit",
+        "clm_space_satellit_at_t_and_ast_spacemobile_engineering_the"
       ],
       "status": "growing",
       "theme": "Space / Satellite",
@@ -202,8 +205,8 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 1.0,
-      "convergence_score": 0.45,
+      "avg_rank": 3.0,
+      "convergence_score": 0.375,
       "convergence_tier": "MEDIUM",
       "direct_mentions": 0,
       "models_mentioning": 1,
@@ -213,11 +216,11 @@
       ],
       "score": 0.9167,
       "score_components": {
-        "catalyst_weight": 0.5,
+        "catalyst_weight": 1.0,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4506,
+        "evidence_strength": 0.4592,
         "exposure_strength": 0.93,
-        "freshness_weight": 0.6668,
+        "freshness_weight": 0.7614,
         "llm_score": 0.9167,
         "tradability_weight": 1.0
       },
@@ -252,7 +255,9 @@
         "clm_quantum_comput_ionq_ionq_achieves_record_1_khz_quantum",
         "clm_quantum_comput_ionq_ionq_advances_to_darpa_qbi_stage_c",
         "clm_quantum_comput_ionq_ionq_announces_record_3q26_revenues",
-        "clm_quantum_comput_ionq_ionq_completes_acquisition_of_elisi"
+        "clm_quantum_comput_ionq_ionq_completes_acquisition_of_elisi",
+        "clm_quantum_comput_ionq_ionq_amp_notch_compute_partner_to_b",
+        "clm_quantum_comput_ionq_ionq_selected_for_uk_rsquo_s_proqur"
       ],
       "status": "peak_hype",
       "theme": "Quantum Computing",
@@ -277,7 +282,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.88,
-        "freshness_weight": 0.5,
+        "freshness_weight": 0.4833,
         "llm_score": 0.9156,
         "tradability_weight": 1.0
       },
@@ -318,7 +323,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4576,
         "exposure_strength": 0.9,
-        "freshness_weight": 0.5667,
+        "freshness_weight": 0.55,
         "llm_score": 0.9147,
         "tradability_weight": 1.0
       },
@@ -348,9 +353,9 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 3.0,
-      "convergence_score": 0.375,
-      "convergence_tier": "MEDIUM",
+      "avg_rank": 6.0,
+      "convergence_score": 0.263,
+      "convergence_tier": "LOW",
       "direct_mentions": 0,
       "models_mentioning": 1,
       "row_sources": [
@@ -361,9 +366,9 @@
       "score_components": {
         "catalyst_weight": 1.0,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4404,
+        "evidence_strength": 0.422,
         "exposure_strength": 0.9,
-        "freshness_weight": 0.3588,
+        "freshness_weight": 0.3026,
         "llm_score": 0.9107,
         "tradability_weight": 1.0
       },
@@ -413,9 +418,9 @@
       "score_components": {
         "catalyst_weight": 1.0,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.443,
+        "evidence_strength": 0.4426,
         "exposure_strength": 0.9,
-        "freshness_weight": 0.4843,
+        "freshness_weight": 0.4792,
         "llm_score": 0.9084,
         "tradability_weight": 1.0
       },
@@ -471,7 +476,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.85,
-        "freshness_weight": 0.0667,
+        "freshness_weight": 0.05,
         "llm_score": 0.9074,
         "tradability_weight": 1.0
       },
@@ -494,9 +499,9 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 2.0,
-      "convergence_score": 0.412,
-      "convergence_tier": "MEDIUM",
+      "avg_rank": 7.0,
+      "convergence_score": 0.225,
+      "convergence_tier": "LOW",
       "direct_mentions": 0,
       "models_mentioning": 1,
       "row_sources": [
@@ -507,9 +512,9 @@
       "score_components": {
         "catalyst_weight": 1.0,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4767,
+        "evidence_strength": 0.4692,
         "exposure_strength": 0.9,
-        "freshness_weight": 0.5918,
+        "freshness_weight": 0.5361,
         "llm_score": 0.9066,
         "tradability_weight": 1.0
       },
@@ -558,9 +563,9 @@
       "score_components": {
         "catalyst_weight": 0.5,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4829,
+        "evidence_strength": 0.4857,
         "exposure_strength": 0.85,
-        "freshness_weight": 0.2593,
+        "freshness_weight": 0.2463,
         "llm_score": 0.9047,
         "tradability_weight": 1.0
       },
@@ -590,9 +595,9 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 5.0,
-      "convergence_score": 0.3,
-      "convergence_tier": "LOW",
+      "avg_rank": 3.0,
+      "convergence_score": 0.375,
+      "convergence_tier": "MEDIUM",
       "direct_mentions": 0,
       "models_mentioning": 1,
       "row_sources": [
@@ -605,7 +610,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.7,
-        "freshness_weight": 0.4956,
+        "freshness_weight": 0.6042,
         "llm_score": 0.9017,
         "tradability_weight": 1.0
       },
@@ -634,9 +639,9 @@
     },
     {
       "avg_rank": 1.0,
-      "convergence_score": 0.625,
-      "convergence_tier": "HIGH",
-      "direct_mentions": 1,
+      "convergence_score": 0.45,
+      "convergence_tier": "MEDIUM",
+      "direct_mentions": 0,
       "models_mentioning": 1,
       "row_sources": [
         "llm_survey",
@@ -689,9 +694,9 @@
       "score_components": {
         "catalyst_weight": 0.5,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4988,
+        "evidence_strength": 0.4991,
         "exposure_strength": 0.8,
-        "freshness_weight": 0.5231,
+        "freshness_weight": 0.5693,
         "llm_score": 0.8947,
         "tradability_weight": 1.0
       },
@@ -738,7 +743,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.76,
-        "freshness_weight": 0.3863,
+        "freshness_weight": 0.3849,
         "llm_score": 0.8926,
         "tradability_weight": 1.0
       },
@@ -776,7 +781,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4661,
         "exposure_strength": 0.7,
-        "freshness_weight": 0.6334,
+        "freshness_weight": 0.6232,
         "llm_score": 0.8861,
         "tradability_weight": 1.0
       },
@@ -799,10 +804,10 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 3.0,
-      "convergence_score": 0.55,
-      "convergence_tier": "MEDIUM",
-      "direct_mentions": 1,
+      "avg_rank": 5.0,
+      "convergence_score": 0.3,
+      "convergence_tier": "LOW",
+      "direct_mentions": 0,
       "models_mentioning": 1,
       "row_sources": [
         "theme_opportunity_generator",
@@ -812,9 +817,9 @@
       "score_components": {
         "catalyst_weight": 0.5,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4553,
+        "evidence_strength": 0.4562,
         "exposure_strength": 0.72,
-        "freshness_weight": 0.3133,
+        "freshness_weight": 0.2967,
         "llm_score": 0.8846,
         "tradability_weight": 1.0
       },
@@ -839,10 +844,10 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 7.0,
-      "convergence_score": 0.225,
-      "convergence_tier": "LOW",
-      "direct_mentions": 0,
+      "avg_rank": 6.0,
+      "convergence_score": 0.438,
+      "convergence_tier": "MEDIUM",
+      "direct_mentions": 1,
       "models_mentioning": 1,
       "row_sources": [
         "theme_opportunity_generator",
@@ -854,7 +859,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.7,
-        "freshness_weight": 0.4236,
+        "freshness_weight": 0.4192,
         "llm_score": 0.8842,
         "tradability_weight": 1.0
       },
@@ -930,7 +935,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.85,
-        "freshness_weight": 0.297,
+        "freshness_weight": 0.2872,
         "llm_score": 0.8803,
         "tradability_weight": 1.0
       },
@@ -960,8 +965,8 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 6.0,
-      "convergence_score": 0.263,
+      "avg_rank": 7.0,
+      "convergence_score": 0.225,
       "convergence_tier": "LOW",
       "direct_mentions": 0,
       "models_mentioning": 1,
@@ -1021,7 +1026,7 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 8.0,
+      "avg_rank": 9.0,
       "convergence_score": 0.2,
       "convergence_tier": "LOW",
       "direct_mentions": 0,
@@ -1034,9 +1039,9 @@
       "score_components": {
         "catalyst_weight": 1.0,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4372,
+        "evidence_strength": 0.4371,
         "exposure_strength": 0.86,
-        "freshness_weight": 0.3083,
+        "freshness_weight": 0.2979,
         "llm_score": 0.869,
         "tradability_weight": 1.0
       },
@@ -1067,8 +1072,8 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 7.0,
-      "convergence_score": 0.225,
+      "avg_rank": 6.0,
+      "convergence_score": 0.263,
       "convergence_tier": "LOW",
       "direct_mentions": 0,
       "models_mentioning": 1,
@@ -1082,7 +1087,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.85,
-        "freshness_weight": 0.6256,
+        "freshness_weight": 0.7758,
         "llm_score": 0.8595,
         "tradability_weight": 1.0
       },
@@ -1147,9 +1152,9 @@
       "score_components": {
         "catalyst_weight": 0.5,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4377,
+        "evidence_strength": 0.4371,
         "exposure_strength": 0.65,
-        "freshness_weight": 0.5899,
+        "freshness_weight": 0.5832,
         "llm_score": 0.8527,
         "tradability_weight": 1.0
       },
@@ -1185,7 +1190,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.5,
-        "freshness_weight": 0.5857,
+        "freshness_weight": 0.578,
         "llm_score": 0.8442,
         "tradability_weight": 1.0
       },
@@ -1230,9 +1235,9 @@
       "tier": "HIGH"
     },
     {
-      "avg_rank": 5.0,
-      "convergence_score": 0.3,
-      "convergence_tier": "LOW",
+      "avg_rank": 3.0,
+      "convergence_score": 0.375,
+      "convergence_tier": "MEDIUM",
       "direct_mentions": 0,
       "models_mentioning": 1,
       "row_sources": [
@@ -1245,7 +1250,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.65,
-        "freshness_weight": 0.5833,
+        "freshness_weight": 0.5667,
         "llm_score": 0.8403,
         "tradability_weight": 1.0
       },
@@ -1270,7 +1275,9 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 7.0,
+      "avg_rank": 8.0,
+      "convergence_score": 0.2,
+      "convergence_tier": "LOW",
       "direct_mentions": 0,
       "models_mentioning": 1,
       "row_sources": [
@@ -1315,9 +1322,9 @@
       "score_components": {
         "catalyst_weight": 0.5,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.472,
+        "evidence_strength": 0.4762,
         "exposure_strength": 0.9,
-        "freshness_weight": 0.8103,
+        "freshness_weight": 0.8296,
         "llm_score": 0.8328,
         "tradability_weight": 1.0
       },
@@ -1342,7 +1349,8 @@
         "clm_peptides_lilly_breaks_ground_in_pennsylvania_039",
         "clm_peptides_lilly_039_s_foundayo_orforglipron_signif",
         "clm_peptides_lilly_and_hims_amp_hers_expand_access_to",
-        "clm_peptides_lilly_to_present_new_data_across_zepboun"
+        "clm_peptides_lilly_to_present_new_data_across_zepboun",
+        "clm_peptides_lilly_039_s_retatrutide_is_the_first_the"
       ],
       "status": "peak_hype",
       "theme": "GLP-1 / Peptides",
@@ -1367,7 +1375,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.9,
-        "freshness_weight": 0.5215,
+        "freshness_weight": 0.5196,
         "llm_score": 0.8328,
         "tradability_weight": 1.0
       },
@@ -1411,7 +1419,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.88,
-        "freshness_weight": 0.295,
+        "freshness_weight": 0.2941,
         "llm_score": 0.8293,
         "tradability_weight": 1.0
       },
@@ -1441,10 +1449,10 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 3.0,
-      "convergence_score": 0.55,
-      "convergence_tier": "MEDIUM",
-      "direct_mentions": 1,
+      "avg_rank": 6.0,
+      "convergence_score": 0.263,
+      "convergence_tier": "LOW",
+      "direct_mentions": 0,
       "models_mentioning": 1,
       "row_sources": [
         "theme_opportunity_generator",
@@ -1456,7 +1464,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.4,
-        "freshness_weight": 0.5133,
+        "freshness_weight": 0.5043,
         "llm_score": 0.8275,
         "tradability_weight": 1.0
       },
@@ -1497,7 +1505,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.85,
-        "freshness_weight": 0.7325,
+        "freshness_weight": 0.719,
         "llm_score": 0.8249,
         "tradability_weight": 1.0
       },
@@ -1536,7 +1544,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.85,
-        "freshness_weight": 0.4922,
+        "freshness_weight": 0.8148,
         "llm_score": 0.8249,
         "tradability_weight": 1.0
       },
@@ -1562,7 +1570,7 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 8.0,
+      "avg_rank": 9.0,
       "convergence_score": 0.2,
       "convergence_tier": "LOW",
       "direct_mentions": 0,
@@ -1575,9 +1583,9 @@
       "score_components": {
         "catalyst_weight": 1.0,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.482,
+        "evidence_strength": 0.4821,
         "exposure_strength": 0.85,
-        "freshness_weight": 0.6216,
+        "freshness_weight": 0.6133,
         "llm_score": 0.8245,
         "tradability_weight": 1.0
       },
@@ -1625,9 +1633,9 @@
       "score_components": {
         "catalyst_weight": 1.0,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4755,
+        "evidence_strength": 0.4726,
         "exposure_strength": 0.85,
-        "freshness_weight": 0.4494,
+        "freshness_weight": 0.4224,
         "llm_score": 0.8245,
         "tradability_weight": 1.0
       },
@@ -1679,7 +1687,9 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 4.0,
+      "avg_rank": 8.0,
+      "convergence_score": 0.2,
+      "convergence_tier": "LOW",
       "direct_mentions": 0,
       "models_mentioning": 1,
       "row_sources": [
@@ -1719,9 +1729,9 @@
       "score_components": {
         "catalyst_weight": 0.5,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4982,
+        "evidence_strength": 0.4991,
         "exposure_strength": 0.75,
-        "freshness_weight": 0.4218,
+        "freshness_weight": 0.4116,
         "llm_score": 0.822,
         "tradability_weight": 1.0
       },
@@ -1744,9 +1754,9 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 3.0,
-      "convergence_score": 0.55,
-      "convergence_tier": "MEDIUM",
+      "avg_rank": 1.0,
+      "convergence_score": 0.625,
+      "convergence_tier": "HIGH",
       "direct_mentions": 1,
       "models_mentioning": 1,
       "row_sources": [
@@ -1759,7 +1769,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.8,
-        "freshness_weight": 0.4502,
+        "freshness_weight": 0.4458,
         "llm_score": 0.8139,
         "tradability_weight": 1.0
       },
@@ -1783,8 +1793,8 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 2.0,
-      "convergence_score": 0.588,
+      "avg_rank": 3.0,
+      "convergence_score": 0.55,
       "convergence_tier": "MEDIUM",
       "direct_mentions": 1,
       "models_mentioning": 1,
@@ -1798,7 +1808,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.76,
-        "freshness_weight": 0.1833,
+        "freshness_weight": 0.175,
         "llm_score": 0.8129,
         "tradability_weight": 1.0
       },
@@ -1830,7 +1840,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.7,
-        "freshness_weight": 0.4667,
+        "freshness_weight": 0.45,
         "llm_score": 0.812,
         "tradability_weight": 1.0
       },
@@ -1847,7 +1857,9 @@
       "tier": "HIGH"
     },
     {
-      "avg_rank": 7.0,
+      "avg_rank": 5.0,
+      "convergence_score": 0.3,
+      "convergence_tier": "LOW",
       "direct_mentions": 0,
       "models_mentioning": 1,
       "row_sources": [
@@ -1860,7 +1872,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.75,
-        "freshness_weight": 0.2389,
+        "freshness_weight": 0.2278,
         "llm_score": 0.8115,
         "tradability_weight": 1.0
       },
@@ -1884,8 +1896,8 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 7.0,
-      "convergence_score": 0.225,
+      "avg_rank": 6.0,
+      "convergence_score": 0.263,
       "convergence_tier": "LOW",
       "direct_mentions": 0,
       "models_mentioning": 1,
@@ -1934,7 +1946,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.4,
-        "freshness_weight": 0.5548,
+        "freshness_weight": 0.5454,
         "llm_score": 0.8079,
         "tradability_weight": 1.0
       },
@@ -2000,8 +2012,8 @@
       "tier": "HIGH"
     },
     {
-      "avg_rank": 6.0,
-      "convergence_score": 0.438,
+      "avg_rank": 7.0,
+      "convergence_score": 0.4,
       "convergence_tier": "MEDIUM",
       "direct_mentions": 1,
       "models_mentioning": 1,
@@ -2013,9 +2025,9 @@
       "score_components": {
         "catalyst_weight": 0.5,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4297,
+        "evidence_strength": 0.4287,
         "exposure_strength": 0.78,
-        "freshness_weight": 0.3741,
+        "freshness_weight": 0.3677,
         "llm_score": 0.8029,
         "tradability_weight": 1.0
       },
@@ -2040,8 +2052,8 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 8.0,
-      "convergence_score": 0.2,
+      "avg_rank": 4.0,
+      "convergence_score": 0.338,
       "convergence_tier": "LOW",
       "direct_mentions": 0,
       "models_mentioning": 1,
@@ -2081,7 +2093,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.7,
-        "freshness_weight": 0.2935,
+        "freshness_weight": 0.2892,
         "llm_score": 0.8015,
         "tradability_weight": 1.0
       },
@@ -2124,7 +2136,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.25,
-        "freshness_weight": 0.2847,
+        "freshness_weight": 0.2775,
         "llm_score": 0.7975,
         "tradability_weight": 1.0
       },
@@ -2160,7 +2172,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.8,
-        "freshness_weight": 0.3064,
+        "freshness_weight": 0.3015,
         "llm_score": 0.797,
         "tradability_weight": 1.0
       },
@@ -2209,7 +2221,7 @@
       "tier": "HIGH"
     },
     {
-      "avg_rank": 10.0,
+      "avg_rank": 11.0,
       "convergence_score": 0.2,
       "convergence_tier": "LOW",
       "direct_mentions": 0,
@@ -2224,7 +2236,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4504,
         "exposure_strength": 0.65,
-        "freshness_weight": 0.7795,
+        "freshness_weight": 0.7767,
         "llm_score": 0.7915,
         "tradability_weight": 1.0
       },
@@ -2316,8 +2328,8 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 5.0,
-      "convergence_score": 0.475,
+      "avg_rank": 4.0,
+      "convergence_score": 0.512,
       "convergence_tier": "MEDIUM",
       "direct_mentions": 1,
       "models_mentioning": 1,
@@ -2331,7 +2343,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.7,
-        "freshness_weight": 0.6667,
+        "freshness_weight": 0.65,
         "llm_score": 0.7869,
         "tradability_weight": 1.0
       },
@@ -2365,7 +2377,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.65,
-        "freshness_weight": 0.3056,
+        "freshness_weight": 0.2944,
         "llm_score": 0.7849,
         "tradability_weight": 1.0
       },
@@ -2397,7 +2409,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.65,
-        "freshness_weight": 0.5301,
+        "freshness_weight": 0.5223,
         "llm_score": 0.7845,
         "tradability_weight": 1.0
       },
@@ -2433,7 +2445,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.85,
-        "freshness_weight": 0.5333,
+        "freshness_weight": 0.5167,
         "llm_score": 0.784,
         "tradability_weight": 1.0
       },
@@ -2470,7 +2482,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.68,
-        "freshness_weight": 0.3877,
+        "freshness_weight": 0.3863,
         "llm_score": 0.7829,
         "tradability_weight": 1.0
       },
@@ -2491,8 +2503,8 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 4.0,
-      "convergence_score": 0.512,
+      "avg_rank": 3.0,
+      "convergence_score": 0.55,
       "convergence_tier": "MEDIUM",
       "direct_mentions": 1,
       "models_mentioning": 1,
@@ -2506,7 +2518,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.83,
-        "freshness_weight": 0.547,
+        "freshness_weight": 0.4425,
         "llm_score": 0.7808,
         "tradability_weight": 1.0
       },
@@ -2609,8 +2621,8 @@
       "tier": "HIGH"
     },
     {
-      "avg_rank": 8.0,
-      "convergence_score": 0.2,
+      "avg_rank": 6.0,
+      "convergence_score": 0.263,
       "convergence_tier": "LOW",
       "direct_mentions": 0,
       "models_mentioning": 1,
@@ -2624,7 +2636,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.8,
-        "freshness_weight": 0.5265,
+        "freshness_weight": 0.6918,
         "llm_score": 0.774,
         "tradability_weight": 1.0
       },
@@ -2695,7 +2707,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.55,
-        "freshness_weight": 0.5833,
+        "freshness_weight": 0.5667,
         "llm_score": 0.7715,
         "tradability_weight": 1.0
       },
@@ -2713,7 +2725,7 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 9.0,
+      "avg_rank": 8.0,
       "convergence_score": 0.2,
       "convergence_tier": "LOW",
       "direct_mentions": 0,
@@ -2726,9 +2738,9 @@
       "score_components": {
         "catalyst_weight": 1.0,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.428,
+        "evidence_strength": 0.427,
         "exposure_strength": 0.88,
-        "freshness_weight": 0.3875,
+        "freshness_weight": 0.3708,
         "llm_score": 0.7713,
         "tradability_weight": 1.0
       },
@@ -2755,9 +2767,9 @@
     },
     {
       "avg_rank": 4.0,
-      "convergence_score": 0.512,
-      "convergence_tier": "MEDIUM",
-      "direct_mentions": 1,
+      "convergence_score": 0.338,
+      "convergence_tier": "LOW",
+      "direct_mentions": 0,
       "models_mentioning": 1,
       "row_sources": [
         "llm_survey",
@@ -2769,7 +2781,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.7,
-        "freshness_weight": 0.5495,
+        "freshness_weight": 0.544,
         "llm_score": 0.7678,
         "tradability_weight": 1.0
       },
@@ -2832,9 +2844,9 @@
       "score_components": {
         "catalyst_weight": 1.0,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4397,
+        "evidence_strength": 0.4395,
         "exposure_strength": 0.55,
-        "freshness_weight": 0.4468,
+        "freshness_weight": 0.5487,
         "llm_score": 0.7645,
         "tradability_weight": 1.0
       },
@@ -2864,9 +2876,9 @@
       "score_components": {
         "catalyst_weight": 1.0,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4333,
+        "evidence_strength": 0.434,
         "exposure_strength": 0.15,
-        "freshness_weight": 0.5352,
+        "freshness_weight": 0.5648,
         "llm_score": 0.7643,
         "tradability_weight": 1.0
       },
@@ -3053,7 +3065,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.82,
-        "freshness_weight": 0.4667,
+        "freshness_weight": 0.45,
         "llm_score": 0.7593,
         "tradability_weight": 1.0
       },
@@ -3078,10 +3090,10 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 2.0,
-      "convergence_score": 0.412,
-      "convergence_tier": "MEDIUM",
-      "direct_mentions": 0,
+      "avg_rank": 1.0,
+      "convergence_score": 0.625,
+      "convergence_tier": "HIGH",
+      "direct_mentions": 1,
       "models_mentioning": 1,
       "row_sources": [
         "llm_survey",
@@ -3131,7 +3143,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.5,
-        "freshness_weight": 0.9123,
+        "freshness_weight": 0.9096,
         "llm_score": 0.755,
         "tradability_weight": 1.0
       },
@@ -3167,7 +3179,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.5,
-        "freshness_weight": 0.2556,
+        "freshness_weight": 0.3333,
         "llm_score": 0.7549,
         "tradability_weight": 1.0
       },
@@ -3228,9 +3240,9 @@
       "score_components": {
         "catalyst_weight": 1.0,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4864,
+        "evidence_strength": 0.4591,
         "exposure_strength": 0.5,
-        "freshness_weight": 0.397,
+        "freshness_weight": 0.4076,
         "llm_score": 0.7539,
         "tradability_weight": 1.0
       },
@@ -3249,7 +3261,8 @@
         "clm_defense_ai_leidos_delivers_strong_third_quarter_and",
         "clm_defense_ai_leidos_introduces_headway_dispatch_for_a",
         "clm_defense_ai_form_8_k_for_leidos_holdings_inc_filed_1",
-        "clm_defense_ai_leidos_building_low_signature_air_defens"
+        "clm_defense_ai_leidos_building_low_signature_air_defens",
+        "clm_defense_ai_leidos_to_boost_pentagon_s_gps_denied_na"
       ],
       "status": "growing",
       "theme": "Defense AI",
@@ -3260,8 +3273,6 @@
     },
     {
       "avg_rank": 10.0,
-      "convergence_score": 0.2,
-      "convergence_tier": "LOW",
       "direct_mentions": 0,
       "models_mentioning": 1,
       "row_sources": [
@@ -3272,9 +3283,9 @@
       "score_components": {
         "catalyst_weight": 0.5,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4665,
+        "evidence_strength": 0.4668,
         "exposure_strength": 0.75,
-        "freshness_weight": 0.7677,
+        "freshness_weight": 0.7622,
         "llm_score": 0.7528,
         "tradability_weight": 1.0
       },
@@ -3312,7 +3323,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.2,
-        "freshness_weight": 0.175,
+        "freshness_weight": 0.1667,
         "llm_score": 0.7527,
         "tradability_weight": 1.0
       },
@@ -3340,8 +3351,8 @@
       "total_mentions": 2
     },
     {
-      "avg_rank": 6.0,
-      "convergence_score": 0.263,
+      "avg_rank": 5.0,
+      "convergence_score": 0.3,
       "convergence_tier": "LOW",
       "direct_mentions": 0,
       "models_mentioning": 1,
@@ -3389,7 +3400,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.2,
-        "freshness_weight": 0.8,
+        "freshness_weight": 0.7973,
         "llm_score": 0.7527,
         "tradability_weight": 1.0
       },
@@ -3426,7 +3437,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.1,
-        "freshness_weight": 0.7562,
+        "freshness_weight": 0.7534,
         "llm_score": 0.7526,
         "tradability_weight": 1.0
       },
@@ -3459,7 +3470,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.8,
-        "freshness_weight": 0.4833,
+        "freshness_weight": 0.7083,
         "llm_score": 0.7505,
         "tradability_weight": 1.0
       },
@@ -3488,8 +3499,8 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 7.0,
-      "convergence_score": 0.225,
+      "avg_rank": 5.0,
+      "convergence_score": 0.3,
       "convergence_tier": "LOW",
       "direct_mentions": 0,
       "models_mentioning": 1,
@@ -3503,7 +3514,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.85,
-        "freshness_weight": 0.7168,
+        "freshness_weight": 0.7069,
         "llm_score": 0.7492,
         "tradability_weight": 1.0
       },
@@ -3542,9 +3553,9 @@
       "score_components": {
         "catalyst_weight": 1.0,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4347,
+        "evidence_strength": 0.4342,
         "exposure_strength": 0.65,
-        "freshness_weight": 0.4167,
+        "freshness_weight": 0.4056,
         "llm_score": 0.745,
         "tradability_weight": 1.0
       },
@@ -3581,9 +3592,9 @@
       "score_components": {
         "catalyst_weight": 0.5,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4955,
+        "evidence_strength": 0.4958,
         "exposure_strength": 0.45,
-        "freshness_weight": 0.4088,
+        "freshness_weight": 0.4805,
         "llm_score": 0.745,
         "tradability_weight": 1.0
       },
@@ -3641,7 +3652,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.45,
-        "freshness_weight": 0.8932,
+        "freshness_weight": 0.8904,
         "llm_score": 0.7445,
         "tradability_weight": 1.0
       },
@@ -3665,9 +3676,9 @@
     },
     {
       "avg_rank": 3.0,
-      "convergence_score": 0.55,
+      "convergence_score": 0.375,
       "convergence_tier": "MEDIUM",
-      "direct_mentions": 1,
+      "direct_mentions": 0,
       "models_mentioning": 1,
       "row_sources": [
         "theme_opportunity_generator",
@@ -3679,7 +3690,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.15,
-        "freshness_weight": 0.61,
+        "freshness_weight": 0.603,
         "llm_score": 0.7427,
         "tradability_weight": 1.0
       },
@@ -3701,9 +3712,9 @@
     },
     {
       "avg_rank": 4.0,
-      "convergence_score": 0.338,
-      "convergence_tier": "LOW",
-      "direct_mentions": 0,
+      "convergence_score": 0.512,
+      "convergence_tier": "MEDIUM",
+      "direct_mentions": 1,
       "models_mentioning": 1,
       "row_sources": [
         "theme_opportunity_generator",
@@ -3713,9 +3724,9 @@
       "score_components": {
         "catalyst_weight": 0.5,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4373,
+        "evidence_strength": 0.437,
         "exposure_strength": 0.35,
-        "freshness_weight": 0.6611,
+        "freshness_weight": 0.6559,
         "llm_score": 0.742,
         "tradability_weight": 1.0
       },
@@ -3759,7 +3770,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.6,
-        "freshness_weight": 0.4167,
+        "freshness_weight": 0.4,
         "llm_score": 0.74,
         "tradability_weight": 1.0
       },
@@ -3781,7 +3792,7 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 9.0,
+      "avg_rank": 8.0,
       "convergence_score": 0.2,
       "convergence_tier": "LOW",
       "direct_mentions": 0,
@@ -3796,7 +3807,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.86,
-        "freshness_weight": 0.6749,
+        "freshness_weight": 0.6652,
         "llm_score": 0.7377,
         "tradability_weight": 1.0
       },
@@ -3842,7 +3853,7 @@
       "tier": "MEDIUM"
     },
     {
-      "avg_rank": 11.0,
+      "avg_rank": 12.0,
       "convergence_score": 0.2,
       "convergence_tier": "LOW",
       "direct_mentions": 0,
@@ -3873,7 +3884,9 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 5.0,
+      "avg_rank": 8.0,
+      "convergence_score": 0.2,
+      "convergence_tier": "LOW",
       "direct_mentions": 0,
       "models_mentioning": 1,
       "row_sources": [
@@ -3908,10 +3921,10 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 9.0,
-      "convergence_score": 0.2,
-      "convergence_tier": "LOW",
-      "direct_mentions": 0,
+      "avg_rank": 8.0,
+      "convergence_score": 0.375,
+      "convergence_tier": "MEDIUM",
+      "direct_mentions": 1,
       "models_mentioning": 1,
       "row_sources": [
         "theme_opportunity_generator",
@@ -3923,7 +3936,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.45,
-        "freshness_weight": 0.5001,
+        "freshness_weight": 0.4946,
         "llm_score": 0.728,
         "tradability_weight": 1.0
       },
@@ -3985,9 +3998,9 @@
       "score_components": {
         "catalyst_weight": 1.0,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4347,
+        "evidence_strength": 0.4342,
         "exposure_strength": 0.55,
-        "freshness_weight": 0.4167,
+        "freshness_weight": 0.4056,
         "llm_score": 0.725,
         "tradability_weight": 1.0
       },
@@ -4012,6 +4025,8 @@
     },
     {
       "avg_rank": 6.0,
+      "convergence_score": 0.438,
+      "convergence_tier": "MEDIUM",
       "direct_mentions": 1,
       "models_mentioning": 1,
       "row_sources": [
@@ -4024,7 +4039,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.74,
-        "freshness_weight": 0.1966,
+        "freshness_weight": 0.1959,
         "llm_score": 0.7249,
         "tradability_weight": 1.0
       },
@@ -4072,8 +4087,6 @@
     },
     {
       "avg_rank": 6.0,
-      "convergence_score": 0.438,
-      "convergence_tier": "MEDIUM",
       "direct_mentions": 1,
       "models_mentioning": 1,
       "row_sources": [
@@ -4086,7 +4099,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.35,
-        "freshness_weight": 0.3167,
+        "freshness_weight": 0.3,
         "llm_score": 0.7158,
         "tradability_weight": 1.0
       },
@@ -4117,9 +4130,9 @@
       "score_components": {
         "catalyst_weight": 1.0,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4344,
+        "evidence_strength": 0.4339,
         "exposure_strength": 0.3,
-        "freshness_weight": 0.2542,
+        "freshness_weight": 0.2458,
         "llm_score": 0.715,
         "tradability_weight": 1.0
       },
@@ -4203,9 +4216,9 @@
       "score_components": {
         "catalyst_weight": 1.0,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4351,
+        "evidence_strength": 0.4349,
         "exposure_strength": 0.65,
-        "freshness_weight": 0.7,
+        "freshness_weight": 0.6954,
         "llm_score": 0.7075,
         "tradability_weight": 0.0
       },
@@ -4243,7 +4256,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.3,
-        "freshness_weight": 0.4852,
+        "freshness_weight": 0.4732,
         "llm_score": 0.7058,
         "tradability_weight": 1.0
       },
@@ -4327,7 +4340,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.85,
-        "freshness_weight": 0.522,
+        "freshness_weight": 0.5156,
         "llm_score": 0.702,
         "tradability_weight": 1.0
       },
@@ -4365,7 +4378,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4354,
         "exposure_strength": 0.08,
-        "freshness_weight": 0.8374,
+        "freshness_weight": 0.8347,
         "llm_score": 0.6935,
         "tradability_weight": 1.0
       },
@@ -4387,9 +4400,9 @@
       "tier": "MEDIUM"
     },
     {
-      "avg_rank": 1.0,
-      "convergence_score": 0.625,
-      "convergence_tier": "HIGH",
+      "avg_rank": 2.0,
+      "convergence_score": 0.588,
+      "convergence_tier": "MEDIUM",
       "direct_mentions": 1,
       "models_mentioning": 1,
       "row_sources": [
@@ -4402,7 +4415,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.82,
-        "freshness_weight": 0.2917,
+        "freshness_weight": 0.2833,
         "llm_score": 0.6923,
         "tradability_weight": 1.0
       },
@@ -4424,8 +4437,8 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 4.0,
-      "convergence_score": 0.512,
+      "avg_rank": 2.0,
+      "convergence_score": 0.588,
       "convergence_tier": "MEDIUM",
       "direct_mentions": 1,
       "models_mentioning": 1,
@@ -4439,7 +4452,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4158,
         "exposure_strength": 0.18,
-        "freshness_weight": 0.5967,
+        "freshness_weight": 0.5948,
         "llm_score": 0.6858,
         "tradability_weight": 1.0
       },
@@ -4482,7 +4495,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.62,
-        "freshness_weight": 0.6388,
+        "freshness_weight": 0.6291,
         "llm_score": 0.6825,
         "tradability_weight": 1.0
       },
@@ -4530,8 +4543,8 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 6.0,
-      "convergence_score": 0.263,
+      "avg_rank": 4.0,
+      "convergence_score": 0.338,
       "convergence_tier": "LOW",
       "direct_mentions": 0,
       "models_mentioning": 1,
@@ -4562,10 +4575,10 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 4.0,
-      "convergence_score": 0.512,
-      "convergence_tier": "MEDIUM",
-      "direct_mentions": 1,
+      "avg_rank": 7.0,
+      "convergence_score": 0.225,
+      "convergence_tier": "LOW",
+      "direct_mentions": 0,
       "models_mentioning": 1,
       "row_sources": [
         "theme_opportunity_generator",
@@ -4577,7 +4590,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.35,
-        "freshness_weight": 0.0111,
+        "freshness_weight": 0.0056,
         "llm_score": 0.6773,
         "tradability_weight": 1.0
       },
@@ -4595,9 +4608,9 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 3.0,
-      "convergence_score": 0.375,
-      "convergence_tier": "MEDIUM",
+      "avg_rank": 4.0,
+      "convergence_score": 0.338,
+      "convergence_tier": "LOW",
       "direct_mentions": 0,
       "models_mentioning": 1,
       "row_sources": [
@@ -4627,8 +4640,8 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 7.0,
-      "convergence_score": 0.225,
+      "avg_rank": 5.0,
+      "convergence_score": 0.3,
       "convergence_tier": "LOW",
       "direct_mentions": 0,
       "models_mentioning": 1,
@@ -4642,7 +4655,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.1,
-        "freshness_weight": 0.7945,
+        "freshness_weight": 0.7918,
         "llm_score": 0.6739,
         "tradability_weight": 1.0
       },
@@ -4714,9 +4727,9 @@
     },
     {
       "avg_rank": 5.0,
-      "convergence_score": 0.3,
-      "convergence_tier": "LOW",
-      "direct_mentions": 0,
+      "convergence_score": 0.475,
+      "convergence_tier": "MEDIUM",
+      "direct_mentions": 1,
       "models_mentioning": 1,
       "row_sources": [
         "theme_opportunity_generator",
@@ -4726,9 +4739,9 @@
       "score_components": {
         "catalyst_weight": 0.5,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4398,
+        "evidence_strength": 0.4393,
         "exposure_strength": 0.35,
-        "freshness_weight": 0.4519,
+        "freshness_weight": 0.4414,
         "llm_score": 0.664,
         "tradability_weight": 1.0
       },
@@ -4780,10 +4793,10 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 13.0,
-      "convergence_score": 0.2,
-      "convergence_tier": "LOW",
-      "direct_mentions": 0,
+      "avg_rank": 7.0,
+      "convergence_score": 0.4,
+      "convergence_tier": "MEDIUM",
+      "direct_mentions": 1,
       "models_mentioning": 1,
       "row_sources": [
         "theme_opportunity_generator",
@@ -4795,7 +4808,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.35,
-        "freshness_weight": 0.2083,
+        "freshness_weight": 0.2,
         "llm_score": 0.6567,
         "tradability_weight": 1.0
       },
@@ -4911,8 +4924,6 @@
     },
     {
       "avg_rank": 6.0,
-      "convergence_score": 0.263,
-      "convergence_tier": "LOW",
       "direct_mentions": 0,
       "models_mentioning": 1,
       "row_sources": [
@@ -4925,7 +4936,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.55,
-        "freshness_weight": 0.6183,
+        "freshness_weight": 0.6164,
         "llm_score": 0.6455,
         "tradability_weight": 1.0
       },
@@ -4971,7 +4982,9 @@
       "tier": "MEDIUM"
     },
     {
-      "avg_rank": 3.0,
+      "avg_rank": 4.0,
+      "convergence_score": 0.338,
+      "convergence_tier": "LOW",
       "direct_mentions": 0,
       "models_mentioning": 1,
       "row_sources": [
@@ -4982,9 +4995,9 @@
       "score_components": {
         "catalyst_weight": 1.0,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.417,
+        "evidence_strength": 0.4156,
         "exposure_strength": 0.55,
-        "freshness_weight": 0.3917,
+        "freshness_weight": 0.375,
         "llm_score": 0.6438,
         "tradability_weight": 1.0
       },
@@ -5041,7 +5054,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.45,
-        "freshness_weight": 0.25,
+        "freshness_weight": 0.2333,
         "llm_score": 0.6402,
         "tradability_weight": 1.0
       },
@@ -5061,8 +5074,8 @@
       "tier": "MEDIUM"
     },
     {
-      "avg_rank": 2.0,
-      "convergence_score": 0.588,
+      "avg_rank": 3.0,
+      "convergence_score": 0.55,
       "convergence_tier": "MEDIUM",
       "direct_mentions": 1,
       "models_mentioning": 1,
@@ -5074,9 +5087,9 @@
       "score_components": {
         "catalyst_weight": 1.0,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4118,
+        "evidence_strength": 0.4144,
         "exposure_strength": 0.4,
-        "freshness_weight": 0.3181,
+        "freshness_weight": 0.376,
         "llm_score": 0.6372,
         "tradability_weight": 1.0
       },
@@ -5108,10 +5121,10 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 12.0,
-      "convergence_score": 0.2,
-      "convergence_tier": "LOW",
-      "direct_mentions": 0,
+      "avg_rank": 6.0,
+      "convergence_score": 0.438,
+      "convergence_tier": "MEDIUM",
+      "direct_mentions": 1,
       "models_mentioning": 1,
       "row_sources": [
         "theme_opportunity_generator",
@@ -5123,7 +5136,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.35,
-        "freshness_weight": 0.2333,
+        "freshness_weight": 0.225,
         "llm_score": 0.6333,
         "tradability_weight": 1.0
       },
@@ -5144,9 +5157,9 @@
     },
     {
       "avg_rank": 5.0,
-      "convergence_score": 0.475,
-      "convergence_tier": "MEDIUM",
-      "direct_mentions": 1,
+      "convergence_score": 0.3,
+      "convergence_tier": "LOW",
+      "direct_mentions": 0,
       "models_mentioning": 1,
       "row_sources": [
         "theme_opportunity_generator",
@@ -5158,7 +5171,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.2,
-        "freshness_weight": 0.6382,
+        "freshness_weight": 0.6285,
         "llm_score": 0.631,
         "tradability_weight": 1.0
       },
@@ -5182,7 +5195,9 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 4.0,
+      "avg_rank": 6.0,
+      "convergence_score": 0.263,
+      "convergence_tier": "LOW",
       "direct_mentions": 0,
       "models_mentioning": 1,
       "row_sources": [
@@ -5191,11 +5206,11 @@
       ],
       "score": 0.6254,
       "score_components": {
-        "catalyst_weight": 0.5,
+        "catalyst_weight": 1.0,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4339,
+        "evidence_strength": 0.4193,
         "exposure_strength": 0.25,
-        "freshness_weight": 0.6634,
+        "freshness_weight": 0.7469,
         "llm_score": 0.6254,
         "tradability_weight": 1.0
       },
@@ -5204,7 +5219,8 @@
         "clm_bci_neurotech_livanova_reports_second_quarter_2026_res",
         "clm_bci_neurotech_sec_filing_livanova_plc",
         "clm_bci_neurotech_neuromodulation_publishes_full_36_month",
-        "clm_bci_neurotech_livanova_reports_third_quarter_2026_resu"
+        "clm_bci_neurotech_livanova_reports_third_quarter_2026_resu",
+        "clm_bci_neurotech_livanova_advances_neuromodulation_innova"
       ],
       "status": "emerging",
       "theme": "BCI / Neurotech",
@@ -5224,8 +5240,8 @@
       ],
       "score": 0.625,
       "source_capture_ids": [
-        "live-biomechanics-claude-2026-11-30",
-        "live-biomechanics-gpt-2026-11-30"
+        "live-biomechanics-claude-2026-12-07",
+        "live-biomechanics-gpt-2026-12-07"
       ],
       "source_claim_ids": [],
       "status": "growing",
@@ -5246,36 +5262,14 @@
       ],
       "score": 0.625,
       "source_capture_ids": [
-        "live-bci-neurotech-claude-2026-11-30",
-        "live-bci-neurotech-gpt-2026-11-30"
+        "live-quantum-computing-claude-2026-12-07",
+        "live-quantum-computing-gpt-2026-12-07"
       ],
       "source_claim_ids": [],
-      "status": "emerging",
-      "theme": "BCI / Neurotech",
-      "theme_id": "bci-neurotech",
-      "ticker": "NPCE",
-      "tier": "HIGH",
-      "total_mentions": 1
-    },
-    {
-      "avg_rank": 1.0,
-      "convergence_score": 0.625,
-      "convergence_tier": "HIGH",
-      "direct_mentions": 1,
-      "models_mentioning": 1,
-      "row_sources": [
-        "llm_survey"
-      ],
-      "score": 0.625,
-      "source_capture_ids": [
-        "live-robotics-humanoid-claude-2026-11-30",
-        "live-robotics-humanoid-gpt-2026-11-30"
-      ],
-      "source_claim_ids": [],
-      "status": "growing",
-      "theme": "Robotics / Humanoid",
-      "theme_id": "robotics-humanoid",
-      "ticker": "NVDA",
+      "status": "peak_hype",
+      "theme": "Quantum Computing",
+      "theme_id": "quantum-computing",
+      "ticker": "QTUM",
       "tier": "HIGH",
       "total_mentions": 1
     },
@@ -5338,7 +5332,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.45,
-        "freshness_weight": 0.2056,
+        "freshness_weight": 0.1944,
         "llm_score": 0.6131,
         "tradability_weight": 1.0
       },
@@ -5368,7 +5362,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.35,
-        "freshness_weight": 0.7589,
+        "freshness_weight": 0.7562,
         "llm_score": 0.6085,
         "tradability_weight": 1.0
       },
@@ -5395,7 +5389,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.4,
-        "freshness_weight": 0.8274,
+        "freshness_weight": 0.8247,
         "llm_score": 0.607,
         "tradability_weight": 1.0
       },
@@ -5423,7 +5417,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.3,
-        "freshness_weight": 0.4667,
+        "freshness_weight": 0.45,
         "llm_score": 0.595,
         "tradability_weight": 1.0
       },
@@ -5439,8 +5433,8 @@
       "tier": "MEDIUM"
     },
     {
-      "avg_rank": 6.0,
-      "convergence_score": 0.263,
+      "avg_rank": 9.0,
+      "convergence_score": 0.2,
       "convergence_tier": "LOW",
       "direct_mentions": 0,
       "models_mentioning": 1,
@@ -5454,7 +5448,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.25,
-        "freshness_weight": 0.1125,
+        "freshness_weight": 0.1083,
         "llm_score": 0.5942,
         "tradability_weight": 1.0
       },
@@ -5486,7 +5480,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.25,
-        "freshness_weight": 0.2584,
+        "freshness_weight": 0.2575,
         "llm_score": 0.5918,
         "tradability_weight": 1.0
       },
@@ -5530,8 +5524,30 @@
       "tier": "MEDIUM"
     },
     {
-      "avg_rank": 5.0,
-      "convergence_score": 0.3,
+      "avg_rank": 2.0,
+      "convergence_score": 0.588,
+      "convergence_tier": "MEDIUM",
+      "direct_mentions": 1,
+      "models_mentioning": 1,
+      "row_sources": [
+        "llm_survey"
+      ],
+      "score": 0.588,
+      "source_capture_ids": [
+        "live-edge-ai-claude-2026-12-07",
+        "live-edge-ai-gpt-2026-12-07"
+      ],
+      "source_claim_ids": [],
+      "status": "growing",
+      "theme": "Edge AI",
+      "theme_id": "edge-ai",
+      "ticker": "AAPL",
+      "tier": "MEDIUM",
+      "total_mentions": 1
+    },
+    {
+      "avg_rank": 4.0,
+      "convergence_score": 0.338,
       "convergence_tier": "LOW",
       "direct_mentions": 0,
       "models_mentioning": 1,
@@ -5574,14 +5590,14 @@
       ],
       "score": 0.588,
       "source_capture_ids": [
-        "live-bci-neurotech-claude-2026-11-30",
-        "live-bci-neurotech-gpt-2026-11-30"
+        "live-robotics-humanoid-claude-2026-12-07",
+        "live-robotics-humanoid-gpt-2026-12-07"
       ],
       "source_claim_ids": [],
-      "status": "emerging",
-      "theme": "BCI / Neurotech",
-      "theme_id": "bci-neurotech",
-      "ticker": "CLPT",
+      "status": "growing",
+      "theme": "Robotics / Humanoid",
+      "theme_id": "robotics-humanoid",
+      "ticker": "NVDA",
       "tier": "MEDIUM",
       "total_mentions": 1
     },
@@ -5644,28 +5660,6 @@
       "tier": "MEDIUM"
     },
     {
-      "avg_rank": 3.0,
-      "convergence_score": 0.55,
-      "convergence_tier": "MEDIUM",
-      "direct_mentions": 1,
-      "models_mentioning": 1,
-      "row_sources": [
-        "llm_survey"
-      ],
-      "score": 0.55,
-      "source_capture_ids": [
-        "live-robotics-humanoid-claude-2026-11-30",
-        "live-robotics-humanoid-gpt-2026-11-30"
-      ],
-      "source_claim_ids": [],
-      "status": "growing",
-      "theme": "Robotics / Humanoid",
-      "theme_id": "robotics-humanoid",
-      "ticker": "ISRG",
-      "tier": "MEDIUM",
-      "total_mentions": 1
-    },
-    {
       "avg_rank": 8.0,
       "direct_mentions": 1,
       "models_mentioning": 1,
@@ -5679,7 +5673,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.26,
-        "freshness_weight": 0.3417,
+        "freshness_weight": 0.3333,
         "llm_score": 0.55,
         "tradability_weight": 1.0
       },
@@ -5696,28 +5690,6 @@
       "theme": "Robotics / Humanoid",
       "theme_id": "robotics-humanoid",
       "ticker": "ROK",
-      "tier": "MEDIUM",
-      "total_mentions": 1
-    },
-    {
-      "avg_rank": 3.0,
-      "convergence_score": 0.55,
-      "convergence_tier": "MEDIUM",
-      "direct_mentions": 1,
-      "models_mentioning": 1,
-      "row_sources": [
-        "llm_survey"
-      ],
-      "score": 0.55,
-      "source_capture_ids": [
-        "live-synthetic-biology-claude-2026-11-30",
-        "live-synthetic-biology-gpt-2026-11-30"
-      ],
-      "source_claim_ids": [],
-      "status": "growing",
-      "theme": "Synthetic Biology",
-      "theme_id": "synthetic-biology",
-      "ticker": "TMO",
       "tier": "MEDIUM",
       "total_mentions": 1
     },
@@ -5749,8 +5721,8 @@
       "tier": "LOW"
     },
     {
-      "avg_rank": 7.0,
-      "convergence_score": 0.225,
+      "avg_rank": 10.0,
+      "convergence_score": 0.2,
       "convergence_tier": "LOW",
       "direct_mentions": 0,
       "models_mentioning": 1,
@@ -5764,13 +5736,14 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.05,
-        "freshness_weight": 0.7945,
+        "freshness_weight": 0.8575,
         "llm_score": 0.5173,
         "tradability_weight": 1.0
       },
       "source_capture_ids": [],
       "source_claim_ids": [
-        "clm_photonic_compu_synopsys_and_tsmc_partner_to_accelerate"
+        "clm_photonic_compu_synopsys_and_tsmc_partner_to_accelerate",
+        "clm_photonic_compu_ayar_labs_wins_demo_of_the_year_award_at"
       ],
       "status": "growing",
       "theme": "Photonic Computing",
@@ -5815,8 +5788,8 @@
       ],
       "score": 0.512,
       "source_capture_ids": [
-        "live-robotics-humanoid-claude-2026-11-30",
-        "live-robotics-humanoid-gpt-2026-11-30"
+        "live-robotics-humanoid-claude-2026-12-07",
+        "live-robotics-humanoid-gpt-2026-12-07"
       ],
       "source_claim_ids": [],
       "status": "growing",
@@ -5837,52 +5810,8 @@
       ],
       "score": 0.512,
       "source_capture_ids": [
-        "live-synthetic-biology-claude-2026-11-30",
-        "live-synthetic-biology-gpt-2026-11-30"
-      ],
-      "source_claim_ids": [],
-      "status": "growing",
-      "theme": "Synthetic Biology",
-      "theme_id": "synthetic-biology",
-      "ticker": "DHR",
-      "tier": "MEDIUM",
-      "total_mentions": 1
-    },
-    {
-      "avg_rank": 4.0,
-      "convergence_score": 0.512,
-      "convergence_tier": "MEDIUM",
-      "direct_mentions": 1,
-      "models_mentioning": 1,
-      "row_sources": [
-        "llm_survey"
-      ],
-      "score": 0.512,
-      "source_capture_ids": [
-        "live-nuclear-smr-claude-2026-11-30",
-        "live-nuclear-smr-gpt-2026-11-30"
-      ],
-      "source_claim_ids": [],
-      "status": "growing",
-      "theme": "Nuclear / SMR",
-      "theme_id": "nuclear-smr",
-      "ticker": "NLR",
-      "tier": "MEDIUM",
-      "total_mentions": 1
-    },
-    {
-      "avg_rank": 4.0,
-      "convergence_score": 0.512,
-      "convergence_tier": "MEDIUM",
-      "direct_mentions": 1,
-      "models_mentioning": 1,
-      "row_sources": [
-        "llm_survey"
-      ],
-      "score": 0.512,
-      "source_capture_ids": [
-        "live-defense-ai-claude-2026-11-30",
-        "live-defense-ai-gpt-2026-11-30"
+        "live-defense-ai-claude-2026-12-07",
+        "live-defense-ai-gpt-2026-12-07"
       ],
       "source_claim_ids": [],
       "status": "growing",
@@ -5893,106 +5822,18 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 5.0,
-      "convergence_score": 0.475,
+      "avg_rank": 4.0,
+      "convergence_score": 0.512,
       "convergence_tier": "MEDIUM",
       "direct_mentions": 1,
       "models_mentioning": 1,
       "row_sources": [
         "llm_survey"
       ],
-      "score": 0.475,
+      "score": 0.512,
       "source_capture_ids": [
-        "live-space-satellite-claude-2026-11-30",
-        "live-space-satellite-gpt-2026-11-30"
-      ],
-      "source_claim_ids": [],
-      "status": "growing",
-      "theme": "Space / Satellite",
-      "theme_id": "space-satellite",
-      "ticker": "ARKX",
-      "tier": "MEDIUM",
-      "total_mentions": 1
-    },
-    {
-      "avg_rank": 5.0,
-      "convergence_score": 0.475,
-      "convergence_tier": "MEDIUM",
-      "direct_mentions": 1,
-      "models_mentioning": 1,
-      "row_sources": [
-        "llm_survey"
-      ],
-      "score": 0.475,
-      "source_capture_ids": [
-        "live-biomechanics-claude-2026-11-30",
-        "live-biomechanics-gpt-2026-11-30"
-      ],
-      "source_claim_ids": [],
-      "status": "growing",
-      "theme": "Biomechanics",
-      "theme_id": "biomechanics",
-      "ticker": "MDT",
-      "tier": "MEDIUM",
-      "total_mentions": 1
-    },
-    {
-      "avg_rank": 5.0,
-      "convergence_score": 0.475,
-      "convergence_tier": "MEDIUM",
-      "direct_mentions": 1,
-      "models_mentioning": 1,
-      "row_sources": [
-        "llm_survey"
-      ],
-      "score": 0.475,
-      "source_capture_ids": [
-        "live-quantum-computing-claude-2026-11-30",
-        "live-quantum-computing-gpt-2026-11-30"
-      ],
-      "source_claim_ids": [],
-      "status": "peak_hype",
-      "theme": "Quantum Computing",
-      "theme_id": "quantum-computing",
-      "ticker": "QTUM",
-      "tier": "MEDIUM",
-      "total_mentions": 1
-    },
-    {
-      "avg_rank": 5.0,
-      "convergence_score": 0.475,
-      "convergence_tier": "MEDIUM",
-      "direct_mentions": 1,
-      "models_mentioning": 1,
-      "row_sources": [
-        "llm_survey"
-      ],
-      "score": 0.475,
-      "source_capture_ids": [
-        "live-robotics-humanoid-claude-2026-11-30",
-        "live-robotics-humanoid-gpt-2026-11-30"
-      ],
-      "source_claim_ids": [],
-      "status": "growing",
-      "theme": "Robotics / Humanoid",
-      "theme_id": "robotics-humanoid",
-      "ticker": "ROBO",
-      "tier": "MEDIUM",
-      "total_mentions": 1
-    },
-    {
-      "avg_rank": 5.0,
-      "convergence_score": 0.475,
-      "convergence_tier": "MEDIUM",
-      "direct_mentions": 1,
-      "models_mentioning": 1,
-      "row_sources": [
-        "llm_survey"
-      ],
-      "score": 0.475,
-      "source_capture_ids": [
-        "live-nuclear-smr-claude-2026-11-30",
-        "live-nuclear-smr-gpt-2026-11-30"
+        "live-nuclear-smr-claude-2026-12-07",
+        "live-nuclear-smr-gpt-2026-12-07"
       ],
       "source_claim_ids": [],
       "status": "growing",
@@ -6003,18 +5844,128 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 6.0,
-      "convergence_score": 0.438,
+      "avg_rank": 4.0,
+      "convergence_score": 0.512,
       "convergence_tier": "MEDIUM",
       "direct_mentions": 1,
       "models_mentioning": 1,
       "row_sources": [
         "llm_survey"
       ],
-      "score": 0.438,
+      "score": 0.512,
       "source_capture_ids": [
-        "live-defense-ai-claude-2026-11-30",
-        "live-defense-ai-gpt-2026-11-30"
+        "live-bitcoin-mining-claude-2026-12-07",
+        "live-bitcoin-mining-gpt-2026-12-07"
+      ],
+      "source_claim_ids": [],
+      "status": "post_peak",
+      "theme": "Bitcoin Mining",
+      "theme_id": "bitcoin-mining",
+      "ticker": "WGMI",
+      "tier": "MEDIUM",
+      "total_mentions": 1
+    },
+    {
+      "avg_rank": 5.0,
+      "convergence_score": 0.475,
+      "convergence_tier": "MEDIUM",
+      "direct_mentions": 1,
+      "models_mentioning": 1,
+      "row_sources": [
+        "llm_survey"
+      ],
+      "score": 0.475,
+      "source_capture_ids": [
+        "live-nuclear-smr-claude-2026-12-07",
+        "live-nuclear-smr-gpt-2026-12-07"
+      ],
+      "source_claim_ids": [],
+      "status": "growing",
+      "theme": "Nuclear / SMR",
+      "theme_id": "nuclear-smr",
+      "ticker": "NLR",
+      "tier": "MEDIUM",
+      "total_mentions": 1
+    },
+    {
+      "avg_rank": 5.0,
+      "convergence_score": 0.475,
+      "convergence_tier": "MEDIUM",
+      "direct_mentions": 1,
+      "models_mentioning": 1,
+      "row_sources": [
+        "llm_survey"
+      ],
+      "score": 0.475,
+      "source_capture_ids": [
+        "live-robotics-humanoid-claude-2026-12-07",
+        "live-robotics-humanoid-gpt-2026-12-07"
+      ],
+      "source_claim_ids": [],
+      "status": "growing",
+      "theme": "Robotics / Humanoid",
+      "theme_id": "robotics-humanoid",
+      "ticker": "ROBO",
+      "tier": "MEDIUM",
+      "total_mentions": 1
+    },
+    {
+      "avg_rank": 1.0,
+      "convergence_score": 0.45,
+      "convergence_tier": "MEDIUM",
+      "direct_mentions": 0,
+      "models_mentioning": 1,
+      "row_sources": [
+        "llm_survey"
+      ],
+      "score": 0.45,
+      "source_capture_ids": [
+        "live-bci-neurotech-claude-2026-12-07",
+        "live-bci-neurotech-gpt-2026-12-07"
+      ],
+      "source_claim_ids": [],
+      "status": "emerging",
+      "theme": "BCI / Neurotech",
+      "theme_id": "bci-neurotech",
+      "ticker": "NPCE",
+      "tier": "MEDIUM",
+      "total_mentions": 1
+    },
+    {
+      "avg_rank": 2.0,
+      "convergence_score": 0.412,
+      "convergence_tier": "MEDIUM",
+      "direct_mentions": 0,
+      "models_mentioning": 1,
+      "row_sources": [
+        "llm_survey"
+      ],
+      "score": 0.412,
+      "source_capture_ids": [
+        "live-bci-neurotech-claude-2026-12-07",
+        "live-bci-neurotech-gpt-2026-12-07"
+      ],
+      "source_claim_ids": [],
+      "status": "emerging",
+      "theme": "BCI / Neurotech",
+      "theme_id": "bci-neurotech",
+      "ticker": "CLPT",
+      "tier": "MEDIUM",
+      "total_mentions": 1
+    },
+    {
+      "avg_rank": 7.0,
+      "convergence_score": 0.4,
+      "convergence_tier": "MEDIUM",
+      "direct_mentions": 1,
+      "models_mentioning": 1,
+      "row_sources": [
+        "llm_survey"
+      ],
+      "score": 0.4,
+      "source_capture_ids": [
+        "live-defense-ai-claude-2026-12-07",
+        "live-defense-ai-gpt-2026-12-07"
       ],
       "source_claim_ids": [],
       "status": "growing",
@@ -6025,117 +5976,29 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 6.0,
-      "convergence_score": 0.438,
+      "avg_rank": 10.0,
+      "convergence_score": 0.375,
       "convergence_tier": "MEDIUM",
       "direct_mentions": 1,
       "models_mentioning": 1,
       "row_sources": [
         "llm_survey"
       ],
-      "score": 0.438,
+      "score": 0.375,
       "source_capture_ids": [
-        "live-space-satellite-claude-2026-11-30",
-        "live-space-satellite-gpt-2026-11-30"
+        "live-space-satellite-claude-2026-12-07",
+        "live-space-satellite-gpt-2026-12-07"
       ],
       "source_claim_ids": [],
       "status": "growing",
       "theme": "Space / Satellite",
       "theme_id": "space-satellite",
-      "ticker": "UFO",
+      "ticker": "ARKX",
       "tier": "MEDIUM",
       "total_mentions": 1
     },
     {
-      "avg_rank": 7.0,
-      "convergence_score": 0.4,
-      "convergence_tier": "MEDIUM",
-      "direct_mentions": 1,
-      "models_mentioning": 1,
-      "row_sources": [
-        "llm_survey"
-      ],
-      "score": 0.4,
-      "source_capture_ids": [
-        "live-ai-infrastructure-claude-2026-11-30",
-        "live-ai-infrastructure-gpt-2026-11-30"
-      ],
-      "source_claim_ids": [],
-      "status": "peak_hype",
-      "theme": "AI Infrastructure",
-      "theme_id": "ai-infrastructure",
-      "ticker": "EQIX",
-      "tier": "MEDIUM",
-      "total_mentions": 1
-    },
-    {
-      "avg_rank": 7.0,
-      "convergence_score": 0.4,
-      "convergence_tier": "MEDIUM",
-      "direct_mentions": 1,
-      "models_mentioning": 1,
-      "row_sources": [
-        "llm_survey"
-      ],
-      "score": 0.4,
-      "source_capture_ids": [
-        "live-robotics-humanoid-claude-2026-11-30",
-        "live-robotics-humanoid-gpt-2026-11-30"
-      ],
-      "source_claim_ids": [],
-      "status": "growing",
-      "theme": "Robotics / Humanoid",
-      "theme_id": "robotics-humanoid",
-      "ticker": "FANUY",
-      "tier": "MEDIUM",
-      "total_mentions": 1
-    },
-    {
-      "avg_rank": 7.0,
-      "convergence_score": 0.4,
-      "convergence_tier": "MEDIUM",
-      "direct_mentions": 1,
-      "models_mentioning": 1,
-      "row_sources": [
-        "llm_survey"
-      ],
-      "score": 0.4,
-      "source_capture_ids": [
-        "live-defense-ai-claude-2026-11-30",
-        "live-defense-ai-gpt-2026-11-30"
-      ],
-      "source_claim_ids": [],
-      "status": "growing",
-      "theme": "Defense AI",
-      "theme_id": "defense-ai",
-      "ticker": "RTX",
-      "tier": "MEDIUM",
-      "total_mentions": 1
-    },
-    {
-      "avg_rank": 3.0,
-      "convergence_score": 0.375,
-      "convergence_tier": "MEDIUM",
-      "direct_mentions": 0,
-      "models_mentioning": 1,
-      "row_sources": [
-        "llm_survey"
-      ],
-      "score": 0.375,
-      "source_capture_ids": [
-        "live-edge-ai-claude-2026-11-30",
-        "live-edge-ai-gpt-2026-11-30"
-      ],
-      "source_claim_ids": [],
-      "status": "growing",
-      "theme": "Edge AI",
-      "theme_id": "edge-ai",
-      "ticker": "AAPL",
-      "tier": "MEDIUM",
-      "total_mentions": 1
-    },
-    {
-      "avg_rank": 8.0,
+      "avg_rank": 9.0,
       "convergence_score": 0.375,
       "convergence_tier": "MEDIUM",
       "direct_mentions": 1,
@@ -6145,52 +6008,8 @@
       ],
       "score": 0.375,
       "source_capture_ids": [
-        "live-robotics-humanoid-claude-2026-11-30",
-        "live-robotics-humanoid-gpt-2026-11-30"
-      ],
-      "source_claim_ids": [],
-      "status": "growing",
-      "theme": "Robotics / Humanoid",
-      "theme_id": "robotics-humanoid",
-      "ticker": "ABBNY",
-      "tier": "MEDIUM",
-      "total_mentions": 1
-    },
-    {
-      "avg_rank": 3.0,
-      "convergence_score": 0.375,
-      "convergence_tier": "MEDIUM",
-      "direct_mentions": 0,
-      "models_mentioning": 1,
-      "row_sources": [
-        "llm_survey"
-      ],
-      "score": 0.375,
-      "source_capture_ids": [
-        "live-longevity-claude-2026-11-30",
-        "live-longevity-gpt-2026-11-30"
-      ],
-      "source_claim_ids": [],
-      "status": "emerging",
-      "theme": "Longevity",
-      "theme_id": "longevity",
-      "ticker": "DHR",
-      "tier": "MEDIUM",
-      "total_mentions": 1
-    },
-    {
-      "avg_rank": 8.0,
-      "convergence_score": 0.375,
-      "convergence_tier": "MEDIUM",
-      "direct_mentions": 1,
-      "models_mentioning": 1,
-      "row_sources": [
-        "llm_survey"
-      ],
-      "score": 0.375,
-      "source_capture_ids": [
-        "live-ai-infrastructure-claude-2026-11-30",
-        "live-ai-infrastructure-gpt-2026-11-30"
+        "live-ai-infrastructure-claude-2026-12-07",
+        "live-ai-infrastructure-gpt-2026-12-07"
       ],
       "source_claim_ids": [],
       "status": "peak_hype",
@@ -6211,14 +6030,14 @@
       ],
       "score": 0.375,
       "source_capture_ids": [
-        "live-defense-ai-claude-2026-11-30",
-        "live-defense-ai-gpt-2026-11-30"
+        "live-ai-infrastructure-claude-2026-12-07",
+        "live-ai-infrastructure-gpt-2026-12-07"
       ],
       "source_claim_ids": [],
-      "status": "growing",
-      "theme": "Defense AI",
-      "theme_id": "defense-ai",
-      "ticker": "GD",
+      "status": "peak_hype",
+      "theme": "AI Infrastructure",
+      "theme_id": "ai-infrastructure",
+      "ticker": "EQIX",
       "tier": "MEDIUM",
       "total_mentions": 1
     },
@@ -6233,14 +6052,102 @@
       ],
       "score": 0.375,
       "source_capture_ids": [
-        "live-peptides-claude-2026-11-30",
-        "live-peptides-gpt-2026-11-30"
+        "live-photonic-computing-claude-2026-12-07",
+        "live-photonic-computing-gpt-2026-12-07"
+      ],
+      "source_claim_ids": [],
+      "status": "growing",
+      "theme": "Photonic Computing",
+      "theme_id": "photonic-computing",
+      "ticker": "LWLG",
+      "tier": "MEDIUM",
+      "total_mentions": 1
+    },
+    {
+      "avg_rank": 3.0,
+      "convergence_score": 0.375,
+      "convergence_tier": "MEDIUM",
+      "direct_mentions": 0,
+      "models_mentioning": 1,
+      "row_sources": [
+        "llm_survey"
+      ],
+      "score": 0.375,
+      "source_capture_ids": [
+        "live-synthetic-biology-claude-2026-12-07",
+        "live-synthetic-biology-gpt-2026-12-07"
+      ],
+      "source_claim_ids": [],
+      "status": "growing",
+      "theme": "Synthetic Biology",
+      "theme_id": "synthetic-biology",
+      "ticker": "TMO",
+      "tier": "MEDIUM",
+      "total_mentions": 1
+    },
+    {
+      "avg_rank": 9.0,
+      "convergence_score": 0.375,
+      "convergence_tier": "MEDIUM",
+      "direct_mentions": 1,
+      "models_mentioning": 1,
+      "row_sources": [
+        "llm_survey"
+      ],
+      "score": 0.375,
+      "source_capture_ids": [
+        "live-space-satellite-claude-2026-12-07",
+        "live-space-satellite-gpt-2026-12-07"
+      ],
+      "source_claim_ids": [],
+      "status": "growing",
+      "theme": "Space / Satellite",
+      "theme_id": "space-satellite",
+      "ticker": "UFO",
+      "tier": "MEDIUM",
+      "total_mentions": 1
+    },
+    {
+      "avg_rank": 3.0,
+      "convergence_score": 0.375,
+      "convergence_tier": "MEDIUM",
+      "direct_mentions": 0,
+      "models_mentioning": 1,
+      "row_sources": [
+        "llm_survey"
+      ],
+      "score": 0.375,
+      "source_capture_ids": [
+        "live-peptides-claude-2026-12-07",
+        "live-peptides-gpt-2026-12-07"
       ],
       "source_claim_ids": [],
       "status": "peak_hype",
       "theme": "Peptides",
       "theme_id": "peptides",
       "ticker": "VKTX",
+      "tier": "MEDIUM",
+      "total_mentions": 1
+    },
+    {
+      "avg_rank": 8.0,
+      "convergence_score": 0.375,
+      "convergence_tier": "MEDIUM",
+      "direct_mentions": 1,
+      "models_mentioning": 1,
+      "row_sources": [
+        "llm_survey"
+      ],
+      "score": 0.375,
+      "source_capture_ids": [
+        "live-defense-ai-claude-2026-12-07",
+        "live-defense-ai-gpt-2026-12-07"
+      ],
+      "source_claim_ids": [],
+      "status": "growing",
+      "theme": "Defense AI",
+      "theme_id": "defense-ai",
+      "ticker": "XAR",
       "tier": "MEDIUM",
       "total_mentions": 1
     },
@@ -6255,118 +6162,30 @@
       ],
       "score": 0.338,
       "source_capture_ids": [
-        "live-peptides-claude-2026-11-30",
-        "live-peptides-gpt-2026-11-30"
-      ],
-      "source_claim_ids": [],
-      "status": "peak_hype",
-      "theme": "Peptides",
-      "theme_id": "peptides",
-      "ticker": "AMGN",
-      "tier": "LOW",
-      "total_mentions": 1
-    },
-    {
-      "avg_rank": 4.0,
-      "convergence_score": 0.338,
-      "convergence_tier": "LOW",
-      "direct_mentions": 0,
-      "models_mentioning": 1,
-      "row_sources": [
-        "llm_survey"
-      ],
-      "score": 0.338,
-      "source_capture_ids": [
-        "live-longevity-claude-2026-11-30",
-        "live-longevity-gpt-2026-11-30"
-      ],
-      "source_claim_ids": [],
-      "status": "emerging",
-      "theme": "Longevity",
-      "theme_id": "longevity",
-      "ticker": "ILMN",
-      "tier": "LOW",
-      "total_mentions": 1
-    },
-    {
-      "avg_rank": 4.0,
-      "convergence_score": 0.338,
-      "convergence_tier": "LOW",
-      "direct_mentions": 0,
-      "models_mentioning": 1,
-      "row_sources": [
-        "llm_survey"
-      ],
-      "score": 0.338,
-      "source_capture_ids": [
-        "live-bci-neurotech-claude-2026-11-30",
-        "live-bci-neurotech-gpt-2026-11-30"
-      ],
-      "source_claim_ids": [],
-      "status": "emerging",
-      "theme": "BCI / Neurotech",
-      "theme_id": "bci-neurotech",
-      "ticker": "NXL",
-      "tier": "LOW",
-      "total_mentions": 1
-    },
-    {
-      "avg_rank": 4.0,
-      "convergence_score": 0.338,
-      "convergence_tier": "LOW",
-      "direct_mentions": 0,
-      "models_mentioning": 1,
-      "row_sources": [
-        "llm_survey"
-      ],
-      "score": 0.338,
-      "source_capture_ids": [
-        "live-bitcoin-mining-claude-2026-11-30",
-        "live-bitcoin-mining-gpt-2026-11-30"
-      ],
-      "source_claim_ids": [],
-      "status": "post_peak",
-      "theme": "Bitcoin Mining",
-      "theme_id": "bitcoin-mining",
-      "ticker": "WGMI",
-      "tier": "LOW",
-      "total_mentions": 1
-    },
-    {
-      "avg_rank": 5.0,
-      "convergence_score": 0.3,
-      "convergence_tier": "LOW",
-      "direct_mentions": 0,
-      "models_mentioning": 1,
-      "row_sources": [
-        "llm_survey"
-      ],
-      "score": 0.3,
-      "source_capture_ids": [
-        "live-photonic-computing-claude-2026-11-30",
-        "live-photonic-computing-gpt-2026-11-30"
+        "live-synthetic-biology-claude-2026-12-07",
+        "live-synthetic-biology-gpt-2026-12-07"
       ],
       "source_claim_ids": [],
       "status": "growing",
-      "theme": "Photonic Computing",
-      "theme_id": "photonic-computing",
-      "ticker": "CRDO",
+      "theme": "Synthetic Biology",
+      "theme_id": "synthetic-biology",
+      "ticker": "DHR",
       "tier": "LOW",
       "total_mentions": 1
     },
     {
-      "avg_rank": 5.0,
-      "convergence_score": 0.3,
+      "avg_rank": 4.0,
+      "convergence_score": 0.338,
       "convergence_tier": "LOW",
       "direct_mentions": 0,
       "models_mentioning": 1,
       "row_sources": [
         "llm_survey"
       ],
-      "score": 0.3,
+      "score": 0.338,
       "source_capture_ids": [
-        "live-peptides-claude-2026-11-30",
-        "live-peptides-gpt-2026-11-30"
+        "live-peptides-claude-2026-12-07",
+        "live-peptides-gpt-2026-12-07"
       ],
       "source_claim_ids": [],
       "status": "peak_hype",
@@ -6387,162 +6206,140 @@
       ],
       "score": 0.3,
       "source_capture_ids": [
-        "live-bitcoin-mining-claude-2026-11-30",
-        "live-bitcoin-mining-gpt-2026-11-30"
-      ],
-      "source_claim_ids": [],
-      "status": "post_peak",
-      "theme": "Bitcoin Mining",
-      "theme_id": "bitcoin-mining",
-      "ticker": "IBIT",
-      "tier": "LOW",
-      "total_mentions": 1
-    },
-    {
-      "avg_rank": 6.0,
-      "convergence_score": 0.263,
-      "convergence_tier": "LOW",
-      "direct_mentions": 0,
-      "models_mentioning": 1,
-      "row_sources": [
-        "llm_survey"
-      ],
-      "score": 0.263,
-      "source_capture_ids": [
-        "live-longevity-claude-2026-11-30",
-        "live-longevity-gpt-2026-11-30"
+        "live-longevity-claude-2026-12-07",
+        "live-longevity-gpt-2026-12-07"
       ],
       "source_claim_ids": [],
       "status": "emerging",
       "theme": "Longevity",
       "theme_id": "longevity",
-      "ticker": "LCTX",
+      "ticker": "ILMN",
       "tier": "LOW",
       "total_mentions": 1
     },
     {
-      "avg_rank": 6.0,
-      "convergence_score": 0.263,
+      "avg_rank": 5.0,
+      "convergence_score": 0.3,
       "convergence_tier": "LOW",
       "direct_mentions": 0,
       "models_mentioning": 1,
       "row_sources": [
         "llm_survey"
       ],
-      "score": 0.263,
+      "score": 0.3,
       "source_capture_ids": [
-        "live-edge-ai-claude-2026-11-30",
-        "live-edge-ai-gpt-2026-11-30"
-      ],
-      "source_claim_ids": [],
-      "status": "growing",
-      "theme": "Edge AI",
-      "theme_id": "edge-ai",
-      "ticker": "MCHP",
-      "tier": "LOW",
-      "total_mentions": 1
-    },
-    {
-      "avg_rank": 6.0,
-      "convergence_score": 0.263,
-      "convergence_tier": "LOW",
-      "direct_mentions": 0,
-      "models_mentioning": 1,
-      "row_sources": [
-        "llm_survey"
-      ],
-      "score": 0.263,
-      "source_capture_ids": [
-        "live-peptides-claude-2026-11-30",
-        "live-peptides-gpt-2026-11-30"
-      ],
-      "source_claim_ids": [],
-      "status": "peak_hype",
-      "theme": "Peptides",
-      "theme_id": "peptides",
-      "ticker": "PFE",
-      "tier": "LOW",
-      "total_mentions": 1
-    },
-    {
-      "avg_rank": 6.0,
-      "convergence_score": 0.263,
-      "convergence_tier": "LOW",
-      "direct_mentions": 0,
-      "models_mentioning": 1,
-      "row_sources": [
-        "llm_survey"
-      ],
-      "score": 0.263,
-      "source_capture_ids": [
-        "live-biomechanics-claude-2026-11-30",
-        "live-biomechanics-gpt-2026-11-30"
+        "live-biomechanics-claude-2026-12-07",
+        "live-biomechanics-gpt-2026-12-07"
       ],
       "source_claim_ids": [],
       "status": "growing",
       "theme": "Biomechanics",
       "theme_id": "biomechanics",
-      "ticker": "SNN",
+      "ticker": "MDT",
       "tier": "LOW",
       "total_mentions": 1
     },
     {
-      "avg_rank": 7.0,
-      "convergence_score": 0.225,
+      "avg_rank": 5.0,
+      "convergence_score": 0.3,
       "convergence_tier": "LOW",
       "direct_mentions": 0,
       "models_mentioning": 1,
       "row_sources": [
         "llm_survey"
       ],
-      "score": 0.225,
+      "score": 0.3,
       "source_capture_ids": [
-        "live-longevity-claude-2026-11-30",
-        "live-longevity-gpt-2026-11-30"
+        "live-photonic-computing-claude-2026-12-07",
+        "live-photonic-computing-gpt-2026-12-07"
+      ],
+      "source_claim_ids": [],
+      "status": "growing",
+      "theme": "Photonic Computing",
+      "theme_id": "photonic-computing",
+      "ticker": "QUBT",
+      "tier": "LOW",
+      "total_mentions": 1
+    },
+    {
+      "avg_rank": 5.0,
+      "convergence_score": 0.3,
+      "convergence_tier": "LOW",
+      "direct_mentions": 0,
+      "models_mentioning": 1,
+      "row_sources": [
+        "llm_survey"
+      ],
+      "score": 0.3,
+      "source_capture_ids": [
+        "live-peptides-claude-2026-12-07",
+        "live-peptides-gpt-2026-12-07"
+      ],
+      "source_claim_ids": [],
+      "status": "peak_hype",
+      "theme": "Peptides",
+      "theme_id": "peptides",
+      "ticker": "ZEAL",
+      "tier": "LOW",
+      "total_mentions": 1
+    },
+    {
+      "avg_rank": 6.0,
+      "convergence_score": 0.263,
+      "convergence_tier": "LOW",
+      "direct_mentions": 0,
+      "models_mentioning": 1,
+      "row_sources": [
+        "llm_survey"
+      ],
+      "score": 0.263,
+      "source_capture_ids": [
+        "live-peptides-claude-2026-12-07",
+        "live-peptides-gpt-2026-12-07"
+      ],
+      "source_claim_ids": [],
+      "status": "peak_hype",
+      "theme": "Peptides",
+      "theme_id": "peptides",
+      "ticker": "AMGN",
+      "tier": "LOW",
+      "total_mentions": 1
+    },
+    {
+      "avg_rank": 6.0,
+      "convergence_score": 0.263,
+      "convergence_tier": "LOW",
+      "direct_mentions": 0,
+      "models_mentioning": 1,
+      "row_sources": [
+        "llm_survey"
+      ],
+      "score": 0.263,
+      "source_capture_ids": [
+        "live-longevity-claude-2026-12-07",
+        "live-longevity-gpt-2026-12-07"
       ],
       "source_claim_ids": [],
       "status": "emerging",
       "theme": "Longevity",
       "theme_id": "longevity",
-      "ticker": "HIMS",
+      "ticker": "DHR",
       "tier": "LOW",
       "total_mentions": 1
     },
     {
-      "avg_rank": 7.0,
-      "convergence_score": 0.225,
+      "avg_rank": 6.0,
+      "convergence_score": 0.263,
       "convergence_tier": "LOW",
       "direct_mentions": 0,
       "models_mentioning": 1,
       "row_sources": [
         "llm_survey"
       ],
-      "score": 0.225,
+      "score": 0.263,
       "source_capture_ids": [
-        "live-bci-neurotech-claude-2026-11-30",
-        "live-bci-neurotech-gpt-2026-11-30"
-      ],
-      "source_claim_ids": [],
-      "status": "emerging",
-      "theme": "BCI / Neurotech",
-      "theme_id": "bci-neurotech",
-      "ticker": "NVDA",
-      "tier": "LOW",
-      "total_mentions": 1
-    },
-    {
-      "avg_rank": 7.0,
-      "convergence_score": 0.225,
-      "convergence_tier": "LOW",
-      "direct_mentions": 0,
-      "models_mentioning": 1,
-      "row_sources": [
-        "llm_survey"
-      ],
-      "score": 0.225,
-      "source_capture_ids": [
-        "live-solid-state-battery-claude-2026-11-30",
-        "live-solid-state-battery-gpt-2026-11-30"
+        "live-solid-state-battery-claude-2026-12-07",
+        "live-solid-state-battery-gpt-2026-12-07"
       ],
       "source_claim_ids": [],
       "status": "emerging",
@@ -6553,6 +6350,28 @@
       "total_mentions": 1
     },
     {
+      "avg_rank": 6.0,
+      "convergence_score": 0.263,
+      "convergence_tier": "LOW",
+      "direct_mentions": 0,
+      "models_mentioning": 1,
+      "row_sources": [
+        "llm_survey"
+      ],
+      "score": 0.263,
+      "source_capture_ids": [
+        "live-defense-ai-claude-2026-12-07",
+        "live-defense-ai-gpt-2026-12-07"
+      ],
+      "source_claim_ids": [],
+      "status": "growing",
+      "theme": "Defense AI",
+      "theme_id": "defense-ai",
+      "ticker": "RTX",
+      "tier": "LOW",
+      "total_mentions": 1
+    },
+    {
       "avg_rank": 7.0,
       "convergence_score": 0.225,
       "convergence_tier": "LOW",
@@ -6563,30 +6382,8 @@
       ],
       "score": 0.225,
       "source_capture_ids": [
-        "live-peptides-claude-2026-11-30",
-        "live-peptides-gpt-2026-11-30"
-      ],
-      "source_claim_ids": [],
-      "status": "peak_hype",
-      "theme": "Peptides",
-      "theme_id": "peptides",
-      "ticker": "WST",
-      "tier": "LOW",
-      "total_mentions": 1
-    },
-    {
-      "avg_rank": 9.0,
-      "convergence_score": 0.2,
-      "convergence_tier": "LOW",
-      "direct_mentions": 0,
-      "models_mentioning": 1,
-      "row_sources": [
-        "llm_survey"
-      ],
-      "score": 0.2,
-      "source_capture_ids": [
-        "live-synthetic-biology-claude-2026-11-30",
-        "live-synthetic-biology-gpt-2026-11-30"
+        "live-synthetic-biology-claude-2026-12-07",
+        "live-synthetic-biology-gpt-2026-12-07"
       ],
       "source_claim_ids": [],
       "status": "growing",
@@ -6597,68 +6394,112 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 8.0,
-      "convergence_score": 0.2,
+      "avg_rank": 7.0,
+      "convergence_score": 0.225,
       "convergence_tier": "LOW",
       "direct_mentions": 0,
       "models_mentioning": 1,
       "row_sources": [
         "llm_survey"
       ],
-      "score": 0.2,
+      "score": 0.225,
       "source_capture_ids": [
-        "live-synthetic-biology-claude-2026-11-30",
-        "live-synthetic-biology-gpt-2026-11-30"
+        "live-bci-neurotech-claude-2026-12-07",
+        "live-bci-neurotech-gpt-2026-12-07"
       ],
       "source_claim_ids": [],
-      "status": "growing",
-      "theme": "Synthetic Biology",
-      "theme_id": "synthetic-biology",
-      "ticker": "ARKG",
+      "status": "emerging",
+      "theme": "BCI / Neurotech",
+      "theme_id": "bci-neurotech",
+      "ticker": "INSP",
       "tier": "LOW",
       "total_mentions": 1
     },
     {
-      "avg_rank": 14.0,
-      "convergence_score": 0.2,
+      "avg_rank": 7.0,
+      "convergence_score": 0.225,
       "convergence_tier": "LOW",
       "direct_mentions": 0,
       "models_mentioning": 1,
       "row_sources": [
         "llm_survey"
       ],
-      "score": 0.2,
+      "score": 0.225,
       "source_capture_ids": [
-        "live-space-satellite-claude-2026-11-30",
-        "live-space-satellite-gpt-2026-11-30"
-      ],
-      "source_claim_ids": [],
-      "status": "growing",
-      "theme": "Space / Satellite",
-      "theme_id": "space-satellite",
-      "ticker": "BA",
-      "tier": "LOW",
-      "total_mentions": 1
-    },
-    {
-      "avg_rank": 8.0,
-      "convergence_score": 0.2,
-      "convergence_tier": "LOW",
-      "direct_mentions": 0,
-      "models_mentioning": 1,
-      "row_sources": [
-        "llm_survey"
-      ],
-      "score": 0.2,
-      "source_capture_ids": [
-        "live-peptides-claude-2026-11-30",
-        "live-peptides-gpt-2026-11-30"
+        "live-peptides-claude-2026-12-07",
+        "live-peptides-gpt-2026-12-07"
       ],
       "source_claim_ids": [],
       "status": "peak_hype",
       "theme": "Peptides",
       "theme_id": "peptides",
-      "ticker": "BANB.SW",
+      "ticker": "PFE",
+      "tier": "LOW",
+      "total_mentions": 1
+    },
+    {
+      "avg_rank": 7.0,
+      "convergence_score": 0.225,
+      "convergence_tier": "LOW",
+      "direct_mentions": 0,
+      "models_mentioning": 1,
+      "row_sources": [
+        "llm_survey"
+      ],
+      "score": 0.225,
+      "source_capture_ids": [
+        "live-edge-ai-claude-2026-12-07",
+        "live-edge-ai-gpt-2026-12-07"
+      ],
+      "source_claim_ids": [],
+      "status": "growing",
+      "theme": "Edge AI",
+      "theme_id": "edge-ai",
+      "ticker": "SNPS",
+      "tier": "LOW",
+      "total_mentions": 1
+    },
+    {
+      "avg_rank": 7.0,
+      "convergence_score": 0.225,
+      "convergence_tier": "LOW",
+      "direct_mentions": 0,
+      "models_mentioning": 1,
+      "row_sources": [
+        "llm_survey"
+      ],
+      "score": 0.225,
+      "source_capture_ids": [
+        "live-longevity-claude-2026-12-07",
+        "live-longevity-gpt-2026-12-07"
+      ],
+      "source_claim_ids": [],
+      "status": "emerging",
+      "theme": "Longevity",
+      "theme_id": "longevity",
+      "ticker": "TMO",
+      "tier": "LOW",
+      "total_mentions": 1
+    },
+    {
+      "avg_rank": 7.0,
+      "convergence_score": 0.225,
+      "convergence_tier": "LOW",
+      "direct_mentions": 0,
+      "models_mentioning": 1,
+      "row_sources": [
+        "llm_survey"
+      ],
+      "score": 0.225,
+      "source_capture_ids": [
+        "live-robotics-humanoid-claude-2026-12-07",
+        "live-robotics-humanoid-gpt-2026-12-07"
+      ],
+      "source_claim_ids": [],
+      "status": "growing",
+      "theme": "Robotics / Humanoid",
+      "theme_id": "robotics-humanoid",
+      "ticker": "XPEV",
       "tier": "LOW",
       "total_mentions": 1
     },
@@ -6673,14 +6514,36 @@
       ],
       "score": 0.2,
       "source_capture_ids": [
-        "live-defense-ai-claude-2026-11-30",
-        "live-defense-ai-gpt-2026-11-30"
+        "live-robotics-humanoid-claude-2026-12-07",
+        "live-robotics-humanoid-gpt-2026-12-07"
       ],
       "source_claim_ids": [],
       "status": "growing",
-      "theme": "Defense AI",
-      "theme_id": "defense-ai",
-      "ticker": "BBAI",
+      "theme": "Robotics / Humanoid",
+      "theme_id": "robotics-humanoid",
+      "ticker": "ABBNY",
+      "tier": "LOW",
+      "total_mentions": 1
+    },
+    {
+      "avg_rank": 8.0,
+      "convergence_score": 0.2,
+      "convergence_tier": "LOW",
+      "direct_mentions": 0,
+      "models_mentioning": 1,
+      "row_sources": [
+        "llm_survey"
+      ],
+      "score": 0.2,
+      "source_capture_ids": [
+        "live-longevity-claude-2026-12-07",
+        "live-longevity-gpt-2026-12-07"
+      ],
+      "source_claim_ids": [],
+      "status": "emerging",
+      "theme": "Longevity",
+      "theme_id": "longevity",
+      "ticker": "AMGN",
       "tier": "LOW",
       "total_mentions": 1
     },
@@ -6695,8 +6558,8 @@
       ],
       "score": 0.2,
       "source_capture_ids": [
-        "live-edge-ai-claude-2026-11-30",
-        "live-edge-ai-gpt-2026-11-30"
+        "live-edge-ai-claude-2026-12-07",
+        "live-edge-ai-gpt-2026-12-07"
       ],
       "source_claim_ids": [],
       "status": "growing",
@@ -6707,7 +6570,7 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 9.0,
+      "avg_rank": 8.0,
       "convergence_score": 0.2,
       "convergence_tier": "LOW",
       "direct_mentions": 0,
@@ -6717,36 +6580,36 @@
       ],
       "score": 0.2,
       "source_capture_ids": [
-        "live-edge-ai-claude-2026-11-30",
-        "live-edge-ai-gpt-2026-11-30"
+        "live-edge-ai-claude-2026-12-07",
+        "live-edge-ai-gpt-2026-12-07"
+      ],
+      "source_claim_ids": [],
+      "status": "growing",
+      "theme": "Edge AI",
+      "theme_id": "edge-ai",
+      "ticker": "CDNS",
+      "tier": "LOW",
+      "total_mentions": 1
+    },
+    {
+      "avg_rank": 10.0,
+      "convergence_score": 0.2,
+      "convergence_tier": "LOW",
+      "direct_mentions": 0,
+      "models_mentioning": 1,
+      "row_sources": [
+        "llm_survey"
+      ],
+      "score": 0.2,
+      "source_capture_ids": [
+        "live-edge-ai-claude-2026-12-07",
+        "live-edge-ai-gpt-2026-12-07"
       ],
       "source_claim_ids": [],
       "status": "growing",
       "theme": "Edge AI",
       "theme_id": "edge-ai",
       "ticker": "CEVA",
-      "tier": "LOW",
-      "total_mentions": 1
-    },
-    {
-      "avg_rank": 11.0,
-      "convergence_score": 0.2,
-      "convergence_tier": "LOW",
-      "direct_mentions": 0,
-      "models_mentioning": 1,
-      "row_sources": [
-        "llm_survey"
-      ],
-      "score": 0.2,
-      "source_capture_ids": [
-        "live-ai-infrastructure-claude-2026-11-30",
-        "live-ai-infrastructure-gpt-2026-11-30"
-      ],
-      "source_claim_ids": [],
-      "status": "peak_hype",
-      "theme": "AI Infrastructure",
-      "theme_id": "ai-infrastructure",
-      "ticker": "CLS",
       "tier": "LOW",
       "total_mentions": 1
     },
@@ -6761,8 +6624,8 @@
       ],
       "score": 0.2,
       "source_capture_ids": [
-        "live-ai-infrastructure-claude-2026-11-30",
-        "live-ai-infrastructure-gpt-2026-11-30"
+        "live-ai-infrastructure-claude-2026-12-07",
+        "live-ai-infrastructure-gpt-2026-12-07"
       ],
       "source_claim_ids": [],
       "status": "peak_hype",
@@ -6773,7 +6636,7 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 8.0,
+      "avg_rank": 9.0,
       "convergence_score": 0.2,
       "convergence_tier": "LOW",
       "direct_mentions": 0,
@@ -6783,14 +6646,14 @@
       ],
       "score": 0.2,
       "source_capture_ids": [
-        "live-bitcoin-mining-claude-2026-11-30",
-        "live-bitcoin-mining-gpt-2026-11-30"
+        "live-robotics-humanoid-claude-2026-12-07",
+        "live-robotics-humanoid-gpt-2026-12-07"
       ],
       "source_claim_ids": [],
-      "status": "post_peak",
-      "theme": "Bitcoin Mining",
-      "theme_id": "bitcoin-mining",
-      "ticker": "FBTC",
+      "status": "growing",
+      "theme": "Robotics / Humanoid",
+      "theme_id": "robotics-humanoid",
+      "ticker": "FANUY",
       "tier": "LOW",
       "total_mentions": 1
     },
@@ -6805,8 +6668,8 @@
       ],
       "score": 0.2,
       "source_capture_ids": [
-        "live-peptides-claude-2026-11-30",
-        "live-peptides-gpt-2026-11-30"
+        "live-peptides-claude-2026-12-07",
+        "live-peptides-gpt-2026-12-07"
       ],
       "source_claim_ids": [],
       "status": "peak_hype",
@@ -6817,7 +6680,7 @@
       "total_mentions": 1
     },
     {
-      "avg_rank": 8.0,
+      "avg_rank": 11.0,
       "convergence_score": 0.2,
       "convergence_tier": "LOW",
       "direct_mentions": 0,
@@ -6827,19 +6690,19 @@
       ],
       "score": 0.2,
       "source_capture_ids": [
-        "live-photonic-computing-claude-2026-11-30",
-        "live-photonic-computing-gpt-2026-11-30"
+        "live-longevity-claude-2026-12-07",
+        "live-longevity-gpt-2026-12-07"
       ],
       "source_claim_ids": [],
-      "status": "growing",
-      "theme": "Photonic Computing",
-      "theme_id": "photonic-computing",
-      "ticker": "LWLG",
+      "status": "emerging",
+      "theme": "Longevity",
+      "theme_id": "longevity",
+      "ticker": "IBB",
       "tier": "LOW",
       "total_mentions": 1
     },
     {
-      "avg_rank": 9.0,
+      "avg_rank": 11.0,
       "convergence_score": 0.2,
       "convergence_tier": "LOW",
       "direct_mentions": 0,
@@ -6849,58 +6712,36 @@
       ],
       "score": 0.2,
       "source_capture_ids": [
-        "live-ai-infrastructure-claude-2026-11-30",
-        "live-ai-infrastructure-gpt-2026-11-30"
+        "live-robotics-humanoid-claude-2026-12-07",
+        "live-robotics-humanoid-gpt-2026-12-07"
+      ],
+      "source_claim_ids": [],
+      "status": "growing",
+      "theme": "Robotics / Humanoid",
+      "theme_id": "robotics-humanoid",
+      "ticker": "ISRG",
+      "tier": "LOW",
+      "total_mentions": 1
+    },
+    {
+      "avg_rank": 11.0,
+      "convergence_score": 0.2,
+      "convergence_tier": "LOW",
+      "direct_mentions": 0,
+      "models_mentioning": 1,
+      "row_sources": [
+        "llm_survey"
+      ],
+      "score": 0.2,
+      "source_capture_ids": [
+        "live-ai-infrastructure-claude-2026-12-07",
+        "live-ai-infrastructure-gpt-2026-12-07"
       ],
       "source_claim_ids": [],
       "status": "peak_hype",
       "theme": "AI Infrastructure",
       "theme_id": "ai-infrastructure",
       "ticker": "MSFT",
-      "tier": "LOW",
-      "total_mentions": 1
-    },
-    {
-      "avg_rank": 9.0,
-      "convergence_score": 0.2,
-      "convergence_tier": "LOW",
-      "direct_mentions": 0,
-      "models_mentioning": 1,
-      "row_sources": [
-        "llm_survey"
-      ],
-      "score": 0.2,
-      "source_capture_ids": [
-        "live-nuclear-smr-claude-2026-11-30",
-        "live-nuclear-smr-gpt-2026-11-30"
-      ],
-      "source_claim_ids": [],
-      "status": "growing",
-      "theme": "Nuclear / SMR",
-      "theme_id": "nuclear-smr",
-      "ticker": "NNE",
-      "tier": "LOW",
-      "total_mentions": 1
-    },
-    {
-      "avg_rank": 8.0,
-      "convergence_score": 0.2,
-      "convergence_tier": "LOW",
-      "direct_mentions": 0,
-      "models_mentioning": 1,
-      "row_sources": [
-        "llm_survey"
-      ],
-      "score": 0.2,
-      "source_capture_ids": [
-        "live-quantum-computing-claude-2026-11-30",
-        "live-quantum-computing-gpt-2026-11-30"
-      ],
-      "source_claim_ids": [],
-      "status": "peak_hype",
-      "theme": "Quantum Computing",
-      "theme_id": "quantum-computing",
-      "ticker": "NVDA",
       "tier": "LOW",
       "total_mentions": 1
     },
@@ -6915,8 +6756,30 @@
       ],
       "score": 0.2,
       "source_capture_ids": [
-        "live-ai-infrastructure-claude-2026-11-30",
-        "live-ai-infrastructure-gpt-2026-11-30"
+        "live-nuclear-smr-claude-2026-12-07",
+        "live-nuclear-smr-gpt-2026-12-07"
+      ],
+      "source_claim_ids": [],
+      "status": "growing",
+      "theme": "Nuclear / SMR",
+      "theme_id": "nuclear-smr",
+      "ticker": "NNE",
+      "tier": "LOW",
+      "total_mentions": 1
+    },
+    {
+      "avg_rank": 10.0,
+      "convergence_score": 0.2,
+      "convergence_tier": "LOW",
+      "direct_mentions": 0,
+      "models_mentioning": 1,
+      "row_sources": [
+        "llm_survey"
+      ],
+      "score": 0.2,
+      "source_capture_ids": [
+        "live-ai-infrastructure-claude-2026-12-07",
+        "live-ai-infrastructure-gpt-2026-12-07"
       ],
       "source_claim_ids": [],
       "status": "peak_hype",
@@ -6937,14 +6800,146 @@
       ],
       "score": 0.2,
       "source_capture_ids": [
-        "live-defense-ai-claude-2026-11-30",
-        "live-defense-ai-gpt-2026-11-30"
+        "live-defense-ai-claude-2026-12-07",
+        "live-defense-ai-gpt-2026-12-07"
       ],
       "source_claim_ids": [],
       "status": "growing",
       "theme": "Defense AI",
       "theme_id": "defense-ai",
       "ticker": "RCAT",
+      "tier": "LOW",
+      "total_mentions": 1
+    },
+    {
+      "avg_rank": 9.0,
+      "convergence_score": 0.2,
+      "convergence_tier": "LOW",
+      "direct_mentions": 0,
+      "models_mentioning": 1,
+      "row_sources": [
+        "llm_survey"
+      ],
+      "score": 0.2,
+      "source_capture_ids": [
+        "live-longevity-claude-2026-12-07",
+        "live-longevity-gpt-2026-12-07"
+      ],
+      "source_claim_ids": [],
+      "status": "emerging",
+      "theme": "Longevity",
+      "theme_id": "longevity",
+      "ticker": "REGN",
+      "tier": "LOW",
+      "total_mentions": 1
+    },
+    {
+      "avg_rank": 13.0,
+      "convergence_score": 0.2,
+      "convergence_tier": "LOW",
+      "direct_mentions": 0,
+      "models_mentioning": 1,
+      "row_sources": [
+        "llm_survey"
+      ],
+      "score": 0.2,
+      "source_capture_ids": [
+        "live-ai-infrastructure-claude-2026-12-07",
+        "live-ai-infrastructure-gpt-2026-12-07"
+      ],
+      "source_claim_ids": [],
+      "status": "peak_hype",
+      "theme": "AI Infrastructure",
+      "theme_id": "ai-infrastructure",
+      "ticker": "SMH",
+      "tier": "LOW",
+      "total_mentions": 1
+    },
+    {
+      "avg_rank": 14.0,
+      "convergence_score": 0.2,
+      "convergence_tier": "LOW",
+      "direct_mentions": 0,
+      "models_mentioning": 1,
+      "row_sources": [
+        "llm_survey"
+      ],
+      "score": 0.2,
+      "source_capture_ids": [
+        "live-edge-ai-claude-2026-12-07",
+        "live-edge-ai-gpt-2026-12-07"
+      ],
+      "source_claim_ids": [],
+      "status": "growing",
+      "theme": "Edge AI",
+      "theme_id": "edge-ai",
+      "ticker": "SMH",
+      "tier": "LOW",
+      "total_mentions": 1
+    },
+    {
+      "avg_rank": 11.0,
+      "convergence_score": 0.2,
+      "convergence_tier": "LOW",
+      "direct_mentions": 0,
+      "models_mentioning": 1,
+      "row_sources": [
+        "llm_survey"
+      ],
+      "score": 0.2,
+      "source_capture_ids": [
+        "live-photonic-computing-claude-2026-12-07",
+        "live-photonic-computing-gpt-2026-12-07"
+      ],
+      "source_claim_ids": [],
+      "status": "growing",
+      "theme": "Photonic Computing",
+      "theme_id": "photonic-computing",
+      "ticker": "SMH",
+      "tier": "LOW",
+      "total_mentions": 1
+    },
+    {
+      "avg_rank": 14.0,
+      "convergence_score": 0.2,
+      "convergence_tier": "LOW",
+      "direct_mentions": 0,
+      "models_mentioning": 1,
+      "row_sources": [
+        "llm_survey"
+      ],
+      "score": 0.2,
+      "source_capture_ids": [
+        "live-ai-infrastructure-claude-2026-12-07",
+        "live-ai-infrastructure-gpt-2026-12-07"
+      ],
+      "source_claim_ids": [],
+      "status": "peak_hype",
+      "theme": "AI Infrastructure",
+      "theme_id": "ai-infrastructure",
+      "ticker": "SOXX",
+      "tier": "LOW",
+      "total_mentions": 1
+    },
+    {
+      "avg_rank": 13.0,
+      "convergence_score": 0.2,
+      "convergence_tier": "LOW",
+      "direct_mentions": 0,
+      "models_mentioning": 1,
+      "row_sources": [
+        "llm_survey"
+      ],
+      "score": 0.2,
+      "source_capture_ids": [
+        "live-edge-ai-claude-2026-12-07",
+        "live-edge-ai-gpt-2026-12-07"
+      ],
+      "source_claim_ids": [],
+      "status": "growing",
+      "theme": "Edge AI",
+      "theme_id": "edge-ai",
+      "ticker": "SOXX",
       "tier": "LOW",
       "total_mentions": 1
     },
@@ -6959,19 +6954,19 @@
       ],
       "score": 0.2,
       "source_capture_ids": [
-        "live-space-satellite-claude-2026-11-30",
-        "live-space-satellite-gpt-2026-11-30"
+        "live-nuclear-smr-claude-2026-12-07",
+        "live-nuclear-smr-gpt-2026-12-07"
       ],
       "source_claim_ids": [],
       "status": "growing",
-      "theme": "Space / Satellite",
-      "theme_id": "space-satellite",
-      "ticker": "RDW",
+      "theme": "Nuclear / SMR",
+      "theme_id": "nuclear-smr",
+      "ticker": "VST",
       "tier": "LOW",
       "total_mentions": 1
     },
     {
-      "avg_rank": 13.0,
+      "avg_rank": 10.0,
       "convergence_score": 0.2,
       "convergence_tier": "LOW",
       "direct_mentions": 0,
@@ -6981,80 +6976,14 @@
       ],
       "score": 0.2,
       "source_capture_ids": [
-        "live-ai-infrastructure-claude-2026-11-30",
-        "live-ai-infrastructure-gpt-2026-11-30"
+        "live-longevity-claude-2026-12-07",
+        "live-longevity-gpt-2026-12-07"
       ],
       "source_claim_ids": [],
-      "status": "peak_hype",
-      "theme": "AI Infrastructure",
-      "theme_id": "ai-infrastructure",
-      "ticker": "SMH",
-      "tier": "LOW",
-      "total_mentions": 1
-    },
-    {
-      "avg_rank": 13.0,
-      "convergence_score": 0.2,
-      "convergence_tier": "LOW",
-      "direct_mentions": 0,
-      "models_mentioning": 1,
-      "row_sources": [
-        "llm_survey"
-      ],
-      "score": 0.2,
-      "source_capture_ids": [
-        "live-edge-ai-claude-2026-11-30",
-        "live-edge-ai-gpt-2026-11-30"
-      ],
-      "source_claim_ids": [],
-      "status": "growing",
-      "theme": "Edge AI",
-      "theme_id": "edge-ai",
-      "ticker": "SMH",
-      "tier": "LOW",
-      "total_mentions": 1
-    },
-    {
-      "avg_rank": 14.0,
-      "convergence_score": 0.2,
-      "convergence_tier": "LOW",
-      "direct_mentions": 0,
-      "models_mentioning": 1,
-      "row_sources": [
-        "llm_survey"
-      ],
-      "score": 0.2,
-      "source_capture_ids": [
-        "live-ai-infrastructure-claude-2026-11-30",
-        "live-ai-infrastructure-gpt-2026-11-30"
-      ],
-      "source_claim_ids": [],
-      "status": "peak_hype",
-      "theme": "AI Infrastructure",
-      "theme_id": "ai-infrastructure",
-      "ticker": "SOXX",
-      "tier": "LOW",
-      "total_mentions": 1
-    },
-    {
-      "avg_rank": 14.0,
-      "convergence_score": 0.2,
-      "convergence_tier": "LOW",
-      "direct_mentions": 0,
-      "models_mentioning": 1,
-      "row_sources": [
-        "llm_survey"
-      ],
-      "score": 0.2,
-      "source_capture_ids": [
-        "live-edge-ai-claude-2026-11-30",
-        "live-edge-ai-gpt-2026-11-30"
-      ],
-      "source_claim_ids": [],
-      "status": "growing",
-      "theme": "Edge AI",
-      "theme_id": "edge-ai",
-      "ticker": "SOXX",
+      "status": "emerging",
+      "theme": "Longevity",
+      "theme_id": "longevity",
+      "ticker": "XBI",
       "tier": "LOW",
       "total_mentions": 1
     }
