@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T13:55:08Z",
+  "generated_at": "2026-12-19T13:55:09Z",
   "generator": {
     "mode": "merge",
     "name": "merge_convergence",
@@ -21,9 +21,9 @@
       "score_components": {
         "catalyst_weight": 0.5,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4261,
+        "evidence_strength": 0.4249,
         "exposure_strength": 0.85,
-        "freshness_weight": 0.3409,
+        "freshness_weight": 0.3345,
         "llm_score": 0.928,
         "tradability_weight": 1.0
       },
@@ -68,7 +68,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.85,
-        "freshness_weight": 0.5863,
+        "freshness_weight": 0.5766,
         "llm_score": 0.928,
         "tradability_weight": 1.0
       },
@@ -111,9 +111,9 @@
       "score_components": {
         "catalyst_weight": 0.5,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4606,
+        "evidence_strength": 0.4603,
         "exposure_strength": 0.95,
-        "freshness_weight": 0.4813,
+        "freshness_weight": 0.4758,
         "llm_score": 0.9244,
         "tradability_weight": 1.0
       },
@@ -170,9 +170,9 @@
       "score_components": {
         "catalyst_weight": 0.5,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4288,
+        "evidence_strength": 0.4282,
         "exposure_strength": 0.9,
-        "freshness_weight": 0.4515,
+        "freshness_weight": 0.4376,
         "llm_score": 0.9205,
         "tradability_weight": 1.0
       },
@@ -218,9 +218,9 @@
       "score_components": {
         "catalyst_weight": 1.0,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4648,
+        "evidence_strength": 0.4645,
         "exposure_strength": 0.93,
-        "freshness_weight": 0.6887,
+        "freshness_weight": 0.6776,
         "llm_score": 0.9167,
         "tradability_weight": 1.0
       },
@@ -284,7 +284,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.88,
-        "freshness_weight": 0.4542,
+        "freshness_weight": 0.4375,
         "llm_score": 0.9156,
         "tradability_weight": 1.0
       },
@@ -324,9 +324,9 @@
       "score_components": {
         "catalyst_weight": 1.0,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4822,
+        "evidence_strength": 0.4825,
         "exposure_strength": 0.9,
-        "freshness_weight": 0.5848,
+        "freshness_weight": 0.5699,
         "llm_score": 0.9147,
         "tradability_weight": 1.0
       },
@@ -372,9 +372,9 @@
       "score_components": {
         "catalyst_weight": 1.0,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4419,
+        "evidence_strength": 0.4413,
         "exposure_strength": 0.9,
-        "freshness_weight": 0.4094,
+        "freshness_weight": 0.4038,
         "llm_score": 0.9107,
         "tradability_weight": 1.0
       },
@@ -425,9 +425,9 @@
       "score_components": {
         "catalyst_weight": 0.5,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4437,
+        "evidence_strength": 0.4432,
         "exposure_strength": 0.9,
-        "freshness_weight": 0.5138,
+        "freshness_weight": 0.5073,
         "llm_score": 0.9084,
         "tradability_weight": 1.0
       },
@@ -520,9 +520,9 @@
       "score_components": {
         "catalyst_weight": 1.0,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4846,
+        "evidence_strength": 0.4849,
         "exposure_strength": 0.9,
-        "freshness_weight": 0.4968,
+        "freshness_weight": 0.6078,
         "llm_score": 0.9066,
         "tradability_weight": 1.0
       },
@@ -574,7 +574,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.85,
-        "freshness_weight": 0.2611,
+        "freshness_weight": 0.2556,
         "llm_score": 0.9047,
         "tradability_weight": 1.0
       },
@@ -619,7 +619,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.7,
-        "freshness_weight": 0.4514,
+        "freshness_weight": 0.4361,
         "llm_score": 0.9017,
         "tradability_weight": 1.0
       },
@@ -705,7 +705,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.8,
-        "freshness_weight": 0.6623,
+        "freshness_weight": 0.6577,
         "llm_score": 0.8947,
         "tradability_weight": 1.0
       },
@@ -789,9 +789,9 @@
       "score_components": {
         "catalyst_weight": 0.5,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4666,
+        "evidence_strength": 0.4667,
         "exposure_strength": 0.7,
-        "freshness_weight": 0.5215,
+        "freshness_weight": 0.5113,
         "llm_score": 0.8861,
         "tradability_weight": 1.0
       },
@@ -827,9 +827,9 @@
       "score_components": {
         "catalyst_weight": 0.5,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4765,
+        "evidence_strength": 0.4778,
         "exposure_strength": 0.72,
-        "freshness_weight": 0.1889,
+        "freshness_weight": 0.175,
         "llm_score": 0.8846,
         "tradability_weight": 1.0
       },
@@ -870,7 +870,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.7,
-        "freshness_weight": 0.3764,
+        "freshness_weight": 0.3699,
         "llm_score": 0.8842,
         "tradability_weight": 1.0
       },
@@ -946,7 +946,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4525,
         "exposure_strength": 0.85,
-        "freshness_weight": 0.477,
+        "freshness_weight": 0.4631,
         "llm_score": 0.8803,
         "tradability_weight": 1.0
       },
@@ -1052,9 +1052,9 @@
       "score_components": {
         "catalyst_weight": 1.0,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4745,
+        "evidence_strength": 0.4749,
         "exposure_strength": 0.86,
-        "freshness_weight": 0.4896,
+        "freshness_weight": 0.4736,
         "llm_score": 0.869,
         "tradability_weight": 1.0
       },
@@ -1101,9 +1101,9 @@
       "score_components": {
         "catalyst_weight": 0.5,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4743,
+        "evidence_strength": 0.4742,
         "exposure_strength": 0.85,
-        "freshness_weight": 0.7681,
+        "freshness_weight": 0.7626,
         "llm_score": 0.8595,
         "tradability_weight": 1.0
       },
@@ -1169,9 +1169,9 @@
       "score_components": {
         "catalyst_weight": 1.0,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4184,
+        "evidence_strength": 0.4179,
         "exposure_strength": 0.65,
-        "freshness_weight": 0.627,
+        "freshness_weight": 0.6195,
         "llm_score": 0.8527,
         "tradability_weight": 1.0
       },
@@ -1209,7 +1209,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.5,
-        "freshness_weight": 0.5019,
+        "freshness_weight": 0.4905,
         "llm_score": 0.8442,
         "tradability_weight": 1.0
       },
@@ -1271,7 +1271,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.65,
-        "freshness_weight": 0.5,
+        "freshness_weight": 0.4861,
         "llm_score": 0.8403,
         "tradability_weight": 1.0
       },
@@ -1346,7 +1346,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4905,
         "exposure_strength": 0.9,
-        "freshness_weight": 0.8252,
+        "freshness_weight": 0.818,
         "llm_score": 0.8328,
         "tradability_weight": 1.0
       },
@@ -1400,7 +1400,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.9,
-        "freshness_weight": 0.7589,
+        "freshness_weight": 0.7562,
         "llm_score": 0.8328,
         "tradability_weight": 1.0
       },
@@ -1444,7 +1444,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.88,
-        "freshness_weight": 0.4262,
+        "freshness_weight": 0.4213,
         "llm_score": 0.8293,
         "tradability_weight": 1.0
       },
@@ -1490,7 +1490,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.4,
-        "freshness_weight": 0.5892,
+        "freshness_weight": 0.5773,
         "llm_score": 0.8275,
         "tradability_weight": 1.0
       },
@@ -1528,11 +1528,11 @@
       ],
       "score": 0.8249,
       "score_components": {
-        "catalyst_weight": 0.5,
+        "catalyst_weight": 1.0,
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.85,
-        "freshness_weight": 0.6109,
+        "freshness_weight": 0.6628,
         "llm_score": 0.8249,
         "tradability_weight": 1.0
       },
@@ -1549,7 +1549,8 @@
         "clm_synthetic_biol_beam_therapeutics_reports_third_quarter",
         "clm_synthetic_biol_beam_therapeutics_reports_initial_clinic",
         "clm_synthetic_biol_beam_therapeutics_to_present_initial_dat",
-        "clm_synthetic_biol_beam_therapeutics_to_present_updated_cli"
+        "clm_synthetic_biol_beam_therapeutics_to_present_updated_cli",
+        "clm_synthetic_biol_beam_therapeutics_to_present_at_45th_ann"
       ],
       "status": "growing",
       "theme": "Synthetic Biology",
@@ -1572,7 +1573,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.85,
-        "freshness_weight": 0.7595,
+        "freshness_weight": 0.7539,
         "llm_score": 0.8249,
         "tradability_weight": 1.0
       },
@@ -1611,9 +1612,9 @@
       "score_components": {
         "catalyst_weight": 1.0,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4712,
+        "evidence_strength": 0.4711,
         "exposure_strength": 0.85,
-        "freshness_weight": 0.5208,
+        "freshness_weight": 0.5042,
         "llm_score": 0.8245,
         "tradability_weight": 1.0
       },
@@ -1662,9 +1663,9 @@
       "score_components": {
         "catalyst_weight": 1.0,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4628,
+        "evidence_strength": 0.4786,
         "exposure_strength": 0.85,
-        "freshness_weight": 0.4711,
+        "freshness_weight": 0.4934,
         "llm_score": 0.8245,
         "tradability_weight": 1.0
       },
@@ -1760,7 +1761,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.75,
-        "freshness_weight": 0.5148,
+        "freshness_weight": 0.5051,
         "llm_score": 0.822,
         "tradability_weight": 1.0
       },
@@ -1798,7 +1799,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.8,
-        "freshness_weight": 0.4015,
+        "freshness_weight": 0.3971,
         "llm_score": 0.8139,
         "tradability_weight": 1.0
       },
@@ -1837,7 +1838,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.76,
-        "freshness_weight": 0.1833,
+        "freshness_weight": 0.1667,
         "llm_score": 0.8129,
         "tradability_weight": 1.0
       },
@@ -1869,7 +1870,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.7,
-        "freshness_weight": 0.2833,
+        "freshness_weight": 0.2667,
         "llm_score": 0.812,
         "tradability_weight": 1.0
       },
@@ -1901,7 +1902,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.75,
-        "freshness_weight": 0.1889,
+        "freshness_weight": 0.1778,
         "llm_score": 0.8115,
         "tradability_weight": 1.0
       },
@@ -1975,7 +1976,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.4,
-        "freshness_weight": 0.5079,
+        "freshness_weight": 0.4988,
         "llm_score": 0.8079,
         "tradability_weight": 1.0
       },
@@ -2056,9 +2057,9 @@
       "score_components": {
         "catalyst_weight": 0.5,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4165,
+        "evidence_strength": 0.415,
         "exposure_strength": 0.78,
-        "freshness_weight": 0.303,
+        "freshness_weight": 0.2965,
         "llm_score": 0.8029,
         "tradability_weight": 1.0
       },
@@ -2124,7 +2125,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.7,
-        "freshness_weight": 0.6671,
+        "freshness_weight": 0.6574,
         "llm_score": 0.8015,
         "tradability_weight": 1.0
       },
@@ -2167,7 +2168,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.25,
-        "freshness_weight": 0.3756,
+        "freshness_weight": 0.3691,
         "llm_score": 0.7975,
         "tradability_weight": 1.0
       },
@@ -2203,7 +2204,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.8,
-        "freshness_weight": 0.2833,
+        "freshness_weight": 0.2667,
         "llm_score": 0.797,
         "tradability_weight": 1.0
       },
@@ -2267,7 +2268,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.65,
-        "freshness_weight": 0.6296,
+        "freshness_weight": 0.6222,
         "llm_score": 0.7915,
         "tradability_weight": 1.0
       },
@@ -2376,7 +2377,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.7,
-        "freshness_weight": 0.4833,
+        "freshness_weight": 0.4667,
         "llm_score": 0.7869,
         "tradability_weight": 1.0
       },
@@ -2410,7 +2411,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.65,
-        "freshness_weight": 0.1833,
+        "freshness_weight": 0.1722,
         "llm_score": 0.7849,
         "tradability_weight": 1.0
       },
@@ -2442,7 +2443,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.65,
-        "freshness_weight": 0.5204,
+        "freshness_weight": 0.5134,
         "llm_score": 0.7845,
         "tradability_weight": 1.0
       },
@@ -2479,7 +2480,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.85,
-        "freshness_weight": 0.35,
+        "freshness_weight": 0.3333,
         "llm_score": 0.784,
         "tradability_weight": 1.0
       },
@@ -2516,7 +2517,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.68,
-        "freshness_weight": 0.6,
+        "freshness_weight": 0.5833,
         "llm_score": 0.7829,
         "tradability_weight": 1.0
       },
@@ -2553,7 +2554,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.83,
-        "freshness_weight": 0.8575,
+        "freshness_weight": 0.8548,
         "llm_score": 0.7808,
         "tradability_weight": 1.0
       },
@@ -2671,7 +2672,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.8,
-        "freshness_weight": 0.6648,
+        "freshness_weight": 0.65,
         "llm_score": 0.774,
         "tradability_weight": 1.0
       },
@@ -2743,7 +2744,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.55,
-        "freshness_weight": 0.4,
+        "freshness_weight": 0.3833,
         "llm_score": 0.7715,
         "tradability_weight": 1.0
       },
@@ -2774,9 +2775,9 @@
       "score_components": {
         "catalyst_weight": 1.0,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4542,
+        "evidence_strength": 0.4546,
         "exposure_strength": 0.88,
-        "freshness_weight": 0.3278,
+        "freshness_weight": 0.3156,
         "llm_score": 0.7713,
         "tradability_weight": 1.0
       },
@@ -2818,7 +2819,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.7,
-        "freshness_weight": 0.2417,
+        "freshness_weight": 0.2333,
         "llm_score": 0.7678,
         "tradability_weight": 1.0
       },
@@ -2883,7 +2884,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.55,
-        "freshness_weight": 0.3779,
+        "freshness_weight": 0.3715,
         "llm_score": 0.7645,
         "tradability_weight": 1.0
       },
@@ -2913,9 +2914,9 @@
       "score_components": {
         "catalyst_weight": 1.0,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4328,
+        "evidence_strength": 0.4349,
         "exposure_strength": 0.15,
-        "freshness_weight": 0.5642,
+        "freshness_weight": 0.5627,
         "llm_score": 0.7643,
         "tradability_weight": 1.0
       },
@@ -3031,7 +3032,8 @@
         "clm_edge_ai_designing_edge_ai_success_from_ai_models",
         "clm_edge_ai_introducing_the_i_mx_952_applications_pr",
         "clm_edge_ai_start_faster_with_the_i_mx_94_applicatio",
-        "clm_edge_ai_qualcomm_completes_aimotive_acquisition"
+        "clm_edge_ai_qualcomm_completes_aimotive_acquisition",
+        "clm_edge_ai_micron_first_to_ship_automotive_grade_lp"
       ],
       "status": "growing",
       "theme": "Edge AI",
@@ -3108,7 +3110,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.82,
-        "freshness_weight": 0.6184,
+        "freshness_weight": 0.6087,
         "llm_score": 0.7593,
         "tradability_weight": 1.0
       },
@@ -3187,7 +3189,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.5,
-        "freshness_weight": 0.7022,
+        "freshness_weight": 0.6953,
         "llm_score": 0.755,
         "tradability_weight": 1.0
       },
@@ -3224,7 +3226,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.5,
-        "freshness_weight": 0.3889,
+        "freshness_weight": 0.3778,
         "llm_score": 0.7549,
         "tradability_weight": 1.0
       },
@@ -3285,9 +3287,9 @@
       "score_components": {
         "catalyst_weight": 1.0,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4757,
+        "evidence_strength": 0.4758,
         "exposure_strength": 0.5,
-        "freshness_weight": 0.4574,
+        "freshness_weight": 0.4432,
         "llm_score": 0.7539,
         "tradability_weight": 1.0
       },
@@ -3330,9 +3332,9 @@
       "score_components": {
         "catalyst_weight": 0.5,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4616,
+        "evidence_strength": 0.462,
         "exposure_strength": 0.75,
-        "freshness_weight": 0.6981,
+        "freshness_weight": 0.6918,
         "llm_score": 0.7528,
         "tradability_weight": 1.0
       },
@@ -3370,7 +3372,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.2,
-        "freshness_weight": 0.0833,
+        "freshness_weight": 0.075,
         "llm_score": 0.7527,
         "tradability_weight": 1.0
       },
@@ -3447,7 +3449,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.2,
-        "freshness_weight": 0.7918,
+        "freshness_weight": 0.789,
         "llm_score": 0.7527,
         "tradability_weight": 1.0
       },
@@ -3517,7 +3519,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.8,
-        "freshness_weight": 0.6389,
+        "freshness_weight": 0.6222,
         "llm_score": 0.7505,
         "tradability_weight": 1.0
       },
@@ -3562,7 +3564,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.85,
-        "freshness_weight": 0.5732,
+        "freshness_weight": 0.5614,
         "llm_score": 0.7492,
         "tradability_weight": 1.0
       },
@@ -3601,9 +3603,9 @@
       "score_components": {
         "catalyst_weight": 1.0,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4283,
+        "evidence_strength": 0.4275,
         "exposure_strength": 0.65,
-        "freshness_weight": 0.4417,
+        "freshness_weight": 0.425,
         "llm_score": 0.745,
         "tradability_weight": 1.0
       },
@@ -3642,7 +3644,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.45,
-        "freshness_weight": 0.5037,
+        "freshness_weight": 0.4981,
         "llm_score": 0.745,
         "tradability_weight": 1.0
       },
@@ -3700,7 +3702,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.45,
-        "freshness_weight": 0.9192,
+        "freshness_weight": 0.9164,
         "llm_score": 0.7445,
         "tradability_weight": 1.0
       },
@@ -3739,7 +3741,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.15,
-        "freshness_weight": 0.5559,
+        "freshness_weight": 0.5457,
         "llm_score": 0.7427,
         "tradability_weight": 1.0
       },
@@ -3774,9 +3776,9 @@
       "score_components": {
         "catalyst_weight": 0.5,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4239,
+        "evidence_strength": 0.4236,
         "exposure_strength": 0.35,
-        "freshness_weight": 0.6569,
+        "freshness_weight": 0.6512,
         "llm_score": 0.742,
         "tradability_weight": 1.0
       },
@@ -3824,7 +3826,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.6,
-        "freshness_weight": 0.2333,
+        "freshness_weight": 0.2167,
         "llm_score": 0.74,
         "tradability_weight": 1.0
       },
@@ -3861,7 +3863,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.86,
-        "freshness_weight": 0.651,
+        "freshness_weight": 0.639,
         "llm_score": 0.7377,
         "tradability_weight": 1.0
       },
@@ -3989,9 +3991,9 @@
       "score_components": {
         "catalyst_weight": 1.0,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4335,
+        "evidence_strength": 0.4332,
         "exposure_strength": 0.45,
-        "freshness_weight": 0.464,
+        "freshness_weight": 0.4524,
         "llm_score": 0.728,
         "tradability_weight": 1.0
       },
@@ -4056,9 +4058,9 @@
       "score_components": {
         "catalyst_weight": 1.0,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4283,
+        "evidence_strength": 0.4275,
         "exposure_strength": 0.55,
-        "freshness_weight": 0.4417,
+        "freshness_weight": 0.425,
         "llm_score": 0.725,
         "tradability_weight": 1.0
       },
@@ -4097,7 +4099,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.74,
-        "freshness_weight": 0.3781,
+        "freshness_weight": 0.3767,
         "llm_score": 0.7249,
         "tradability_weight": 1.0
       },
@@ -4157,7 +4159,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.35,
-        "freshness_weight": 0.5132,
+        "freshness_weight": 0.5035,
         "llm_score": 0.7158,
         "tradability_weight": 1.0
       },
@@ -4189,9 +4191,9 @@
       "score_components": {
         "catalyst_weight": 0.5,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4256,
+        "evidence_strength": 0.4243,
         "exposure_strength": 0.3,
-        "freshness_weight": 0.2167,
+        "freshness_weight": 0.2056,
         "llm_score": 0.715,
         "tradability_weight": 1.0
       },
@@ -4275,9 +4277,9 @@
       "score_components": {
         "catalyst_weight": 0.5,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4259,
+        "evidence_strength": 0.4256,
         "exposure_strength": 0.65,
-        "freshness_weight": 0.8119,
+        "freshness_weight": 0.8068,
         "llm_score": 0.7075,
         "tradability_weight": 0.0
       },
@@ -4316,7 +4318,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.3,
-        "freshness_weight": 0.353,
+        "freshness_weight": 0.3409,
         "llm_score": 0.7058,
         "tradability_weight": 1.0
       },
@@ -4400,7 +4402,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.85,
-        "freshness_weight": 0.3926,
+        "freshness_weight": 0.3853,
         "llm_score": 0.702,
         "tradability_weight": 1.0
       },
@@ -4438,7 +4440,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4355,
         "exposure_strength": 0.08,
-        "freshness_weight": 0.8073,
+        "freshness_weight": 0.8046,
         "llm_score": 0.6935,
         "tradability_weight": 1.0
       },
@@ -4475,7 +4477,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.82,
-        "freshness_weight": 0.2,
+        "freshness_weight": 0.1917,
         "llm_score": 0.6923,
         "tradability_weight": 1.0
       },
@@ -4512,7 +4514,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4259,
         "exposure_strength": 0.18,
-        "freshness_weight": 0.8801,
+        "freshness_weight": 0.8774,
         "llm_score": 0.6858,
         "tradability_weight": 1.0
       },
@@ -4555,7 +4557,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.62,
-        "freshness_weight": 0.5321,
+        "freshness_weight": 0.5224,
         "llm_score": 0.6825,
         "tradability_weight": 1.0
       },
@@ -4715,7 +4717,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.1,
-        "freshness_weight": 0.7644,
+        "freshness_weight": 0.7616,
         "llm_score": 0.6739,
         "tradability_weight": 1.0
       },
@@ -4799,9 +4801,9 @@
       "score_components": {
         "catalyst_weight": 0.5,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4318,
+        "evidence_strength": 0.4307,
         "exposure_strength": 0.35,
-        "freshness_weight": 0.4199,
+        "freshness_weight": 0.4067,
         "llm_score": 0.664,
         "tradability_weight": 1.0
       },
@@ -4868,14 +4870,15 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.35,
-        "freshness_weight": 0.1167,
+        "freshness_weight": 0.3992,
         "llm_score": 0.6567,
         "tradability_weight": 1.0
       },
       "source_capture_ids": [],
       "source_claim_ids": [
         "clm_space_satellit_northrop_grumman_wins_u_s_space_force_pr",
-        "clm_space_satellit_nasa_invites_media_to_northrop_grumman_c"
+        "clm_space_satellit_nasa_invites_media_to_northrop_grumman_c",
+        "clm_space_satellit_nasa_northrop_grumman_work_toward_extra"
       ],
       "status": "growing",
       "theme": "Space / Satellite",
@@ -4996,7 +4999,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.55,
-        "freshness_weight": 0.5982,
+        "freshness_weight": 0.5963,
         "llm_score": 0.6455,
         "tradability_weight": 1.0
       },
@@ -5057,7 +5060,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.55,
-        "freshness_weight": 0.2333,
+        "freshness_weight": 0.225,
         "llm_score": 0.6438,
         "tradability_weight": 1.0
       },
@@ -5112,9 +5115,9 @@
       "score_components": {
         "catalyst_weight": 0.5,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4064,
+        "evidence_strength": 0.4049,
         "exposure_strength": 0.45,
-        "freshness_weight": 0.5196,
+        "freshness_weight": 0.5099,
         "llm_score": 0.6402,
         "tradability_weight": 1.0
       },
@@ -5148,9 +5151,9 @@
       "score_components": {
         "catalyst_weight": 0.5,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4109,
+        "evidence_strength": 0.4104,
         "exposure_strength": 0.4,
-        "freshness_weight": 0.4906,
+        "freshness_weight": 0.4795,
         "llm_score": 0.6372,
         "tradability_weight": 1.0
       },
@@ -5197,7 +5200,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.35,
-        "freshness_weight": 0.2833,
+        "freshness_weight": 0.2667,
         "llm_score": 0.6333,
         "tradability_weight": 1.0
       },
@@ -5232,7 +5235,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.2,
-        "freshness_weight": 0.6038,
+        "freshness_weight": 0.5955,
         "llm_score": 0.631,
         "tradability_weight": 1.0
       },
@@ -5270,9 +5273,9 @@
       "score_components": {
         "catalyst_weight": 1.0,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4138,
+        "evidence_strength": 0.4131,
         "exposure_strength": 0.25,
-        "freshness_weight": 0.6452,
+        "freshness_weight": 0.635,
         "llm_score": 0.6254,
         "tradability_weight": 1.0
       },
@@ -5394,7 +5397,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.45,
-        "freshness_weight": 0.125,
+        "freshness_weight": 0.1083,
         "llm_score": 0.6131,
         "tradability_weight": 1.0
       },
@@ -5424,7 +5427,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.4,
-        "freshness_weight": 0.9014,
+        "freshness_weight": 0.8986,
         "llm_score": 0.6108,
         "tradability_weight": 1.0
       },
@@ -5479,7 +5482,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.5,
         "exposure_strength": 0.3,
-        "freshness_weight": 0.2833,
+        "freshness_weight": 0.2667,
         "llm_score": 0.595,
         "tradability_weight": 1.0
       },
@@ -5508,9 +5511,9 @@
       "score_components": {
         "catalyst_weight": 0.5,
         "data_quality_weight": 1.0,
-        "evidence_strength": 0.4215,
+        "evidence_strength": 0.4204,
         "exposure_strength": 0.25,
-        "freshness_weight": 0.3105,
+        "freshness_weight": 0.3057,
         "llm_score": 0.5942,
         "tradability_weight": 1.0
       },
@@ -5732,11 +5735,11 @@
       ],
       "score": 0.55,
       "score_components": {
-        "catalyst_weight": 1.0,
+        "catalyst_weight": 0.5,
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.26,
-        "freshness_weight": 0.25,
+        "freshness_weight": 0.2417,
         "llm_score": 0.55,
         "tradability_weight": 1.0
       },
@@ -5799,7 +5802,7 @@
         "data_quality_weight": 1.0,
         "evidence_strength": 0.4,
         "exposure_strength": 0.05,
-        "freshness_weight": 0.8721,
+        "freshness_weight": 0.8694,
         "llm_score": 0.5173,
         "tradability_weight": 1.0
       },
